@@ -1,0 +1,2188 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T15:49:27.584Z",
+  "vaultDriveFolderId": "1F7W1ZYW2o4iQartFfRaWZhulOJ_6j3jO",
+  "totalCards": 73,
+  "activeCards": 71,
+  "shelves": [
+    {
+      "id": "01_Projects",
+      "label": "Projects",
+      "shortLabel": "Projects",
+      "description": "Technical builds, AI tools, skills, and repos moving through triage to review.",
+      "defaultStatus": "needs_triage",
+      "statuses": [
+        "needs_triage",
+        "approved",
+        "in_progress",
+        "ready_for_review",
+        "done",
+        "archived"
+      ],
+      "accent": "projects",
+      "driveFolderId": "1xpPUzSKfhzR9VEqw4iyM2IqwP3CQlOVJ",
+      "count": 25
+    },
+    {
+      "id": "05_Movies_TV",
+      "label": "Movies & TV",
+      "shortLabel": "Movies & TV",
+      "description": "Queued films, series, and recaps with IMDb links and cast metadata.",
+      "defaultStatus": "queued",
+      "statuses": [
+        "queued",
+        "watching",
+        "watched",
+        "archived"
+      ],
+      "accent": "media",
+      "driveFolderId": "1TeEhWK9tYDu2ETdpQKrGVogt7ivPSscJ",
+      "count": 8
+    },
+    {
+      "id": "06_Gaming",
+      "label": "Gaming",
+      "shortLabel": "Gaming",
+      "description": "Co-op and solo backlog across Steam, emulation, and upcoming releases.",
+      "defaultStatus": "to-try",
+      "statuses": [
+        "to-try",
+        "playing",
+        "completed",
+        "archived"
+      ],
+      "accent": "gaming",
+      "driveFolderId": "1QQhuB_tz18SctFbLG9NTTm72gLFTT0VS",
+      "count": 14
+    },
+    {
+      "id": "03_Locations",
+      "label": "Locations",
+      "shortLabel": "Locations",
+      "description": "Saved Dubai & UAE restaurants, cafes, desert escapes, and day trips.",
+      "defaultStatus": "want-to-visit",
+      "statuses": [
+        "want-to-visit",
+        "visited",
+        "archived"
+      ],
+      "accent": "locations",
+      "driveFolderId": "1M80ZjVbhPmNjd-vMWewBpHanGHXMOT8H",
+      "count": 19
+    },
+    {
+      "id": "02_Shopping",
+      "label": "Shopping",
+      "shortLabel": "Shopping",
+      "description": "Hardware, gadgets, and wishlist items with observed pricing.",
+      "defaultStatus": "wishlist",
+      "statuses": [
+        "wishlist",
+        "bought",
+        "archived"
+      ],
+      "accent": "shopping",
+      "driveFolderId": "1OxPX92roHr5hJbcyQhQ5nNlwJB_xSL-2",
+      "count": 2
+    },
+    {
+      "id": "04_Recipes",
+      "label": "Recipes",
+      "shortLabel": "Recipes",
+      "description": "Saved appetizers, dishes, and quick culinary ideas to try.",
+      "defaultStatus": "to-try",
+      "statuses": [
+        "to-try",
+        "made",
+        "archived"
+      ],
+      "accent": "recipes",
+      "driveFolderId": "1v-vwuOIiHB2uOT43e5TWt4mMfcxXPBql",
+      "count": 2
+    },
+    {
+      "id": "07_Cars",
+      "label": "Cars",
+      "shortLabel": "Cars",
+      "description": "Vehicle research, listings, and pre-purchase inspections.",
+      "defaultStatus": "watching",
+      "statuses": [
+        "watching",
+        "archived"
+      ],
+      "accent": "cars",
+      "driveFolderId": "1c01Fv010iv2EgLbjimJSpwrXlT0eWa9X",
+      "count": 1
+    },
+    {
+      "id": "08_Health_Fitness",
+      "label": "Health & Fitness",
+      "shortLabel": "Health",
+      "description": "Workouts, routines, and wellness protocols.",
+      "defaultStatus": "to-try",
+      "statuses": [
+        "to-try",
+        "done",
+        "archived"
+      ],
+      "accent": "health",
+      "driveFolderId": "1t4L5BeRG86SyuAyj51f4u0aIIdhaa_zE",
+      "count": 0
+    },
+    {
+      "id": "09_Music",
+      "label": "Music",
+      "shortLabel": "Music",
+      "description": "Albums, artists, and tracks queued for listening.",
+      "defaultStatus": "to-listen",
+      "statuses": [
+        "to-listen",
+        "listened",
+        "archived"
+      ],
+      "accent": "music",
+      "driveFolderId": "1o9SZyq0p2uInaAvajoxyhWKJRom4qTkO",
+      "count": 0
+    },
+    {
+      "id": "99_Archive",
+      "label": "Archive",
+      "shortLabel": "Archive",
+      "description": "Archived reference captures preserved without deletion.",
+      "defaultStatus": "archived",
+      "statuses": [
+        "archived"
+      ],
+      "accent": "archive",
+      "driveFolderId": "1bFPhziNF5RK-ZZRnaaai6lsB-hNkP2FZ",
+      "count": 2
+    }
+  ],
+  "cards": [
+    {
+      "id": "01_projects/2026-12-15-proj-aerointelli-website-rebuild",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-aerointelli-website-rebuild.md",
+      "title": "AeroIntelli website rebuild",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "medium",
+      "category": "web-app",
+      "platform": "Figma Site",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T11:09:31.114Z",
+      "tags": [
+        "TBD by Kai"
+      ],
+      "summary": "Screenshot reference pack captured for website rebuild; rebuild scope/stack pending Kai decision.",
+      "details": {},
+      "urls": {
+        "source": "https://aerointellisep30.figma.site/",
+        "drive": "https://drive.google.com/file/d/1E-WrXZRnO1hS5D0QCJjyq--04r8Fy9Lg/view"
+      },
+      "body": "# AeroIntelli website rebuild\n\n## Core Concept\n15-route growth-team portal (Case Study 1); 20 captures incl. meeting letters BM-01..05 expanded + card hover. Pack: aerointelli-rebuild-pack.zip (2.4 MB) in Muse Library, goal figma-site-rebuild-screenshot-packs/files/. Every page/function screenshotted desktop 1920x959 with sitemap, function inventory, design system and flags in REBUILD-NOTES.md inside the pack. Mobile/responsive layouts not captured (fixed desktop viewport).\n\n## MVP\n- [ ] Kai confirms rebuild scope, stack, and whether mobile capture pass is needed\n- [ ] Triage per ICM 01_triage before any build\n\n## User Notes\nKai 2026-12-15: screenshot every page and function for a website rebuild."
+    },
+    {
+      "id": "03_locations/2026-12-15-loc-al-hoota-cave",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-15-loc-al-hoota-cave.md",
+      "title": "Al Hoota Cave",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cave",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-14T23:58:24.887Z",
+      "tags": [],
+      "summary": "2M-year-old, Arabian Peninsula only show cave, 4.5km total 500m public, guided 45min, 850m walk 230 steps, 20-25C humid · Underground lake blind fish Garra barreimiae, bats, stalactites, lion formation, golf cart in (…",
+      "details": {
+        "city": "Al Hamra, Oman",
+        "area": "Jebel Shams foothills"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1172493288566325/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Al+Hoota+Cave+Oman",
+        "drive": "https://drive.google.com/file/d/1-AfkwY_joTqhE5ZPC1inrwtpUUdg2fwo/view"
+      },
+      "body": "# Al Hoota Cave\n\n## Highlights\n- 2M-year-old, Arabian Peninsula only show cave, 4.5km total 500m public, guided 45min, 850m walk 230 steps, 20-25C humid\n- Underground lake blind fish Garra barreimiae, bats, stalactites, lion formation, golf cart in (train replaced)\n- Foreign adult OMR 7 (~AED 67), child OMR 3.5 (~AED 33), under 6 free, max 750/day book ahead, closed Mondays per guides (official site hours vary, confirm)\n- Near Al Hamra/Nizwa 45min, Jebel Shams; Dubai ~4.5-5h, Oman road trip pairing\n- Book: https://www.alhootacave.om/shop/category/ticket-1\n- Maps: https://www.google.com/maps/search/?api=1&query=Al+Hoota+Cave+Oman\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-aurora-entertainment-website-rebuild",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-aurora-entertainment-website-rebuild.md",
+      "title": "Aurora Entertainment website rebuild",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "medium",
+      "category": "web-app",
+      "platform": "Figma Site",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T11:09:32.737Z",
+      "tags": [
+        "TBD by Kai"
+      ],
+      "summary": "Screenshot reference pack captured for website rebuild; rebuild scope/stack pending Kai decision.",
+      "details": {},
+      "urls": {
+        "source": "https://auroraentsep30.figma.site/",
+        "drive": "https://drive.google.com/file/d/1izlK5MGu0dU75JJgpkua3wLvsrLCbf3E/view"
+      },
+      "body": "# Aurora Entertainment website rebuild\n\n## Core Concept\n21-page strategy data pack (Case Study 2, Disney-based); 40 captures incl. search, accordions, region panels, social filter, breaking analyses. Pack: aurora-entertainment-rebuild-pack.zip (30 MB). Every page/function screenshotted desktop 1920x959 with sitemap, function inventory, design system and flags in REBUILD-NOTES.md inside the pack. Mobile/responsive layouts not captured (fixed desktop viewport).\n\n## MVP\n- [ ] Kai confirms rebuild scope, stack, and whether mobile capture pass is needed\n- [ ] Triage per ICM 01_triage before any build\n\n## User Notes\nKai 2026-12-15: screenshot every page and function for a website rebuild."
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-aviation-mission-global-website-rebuild",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-aviation-mission-global-website-rebuild.md",
+      "title": "Aviation Mission Global website rebuild",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "medium",
+      "category": "web-app",
+      "platform": "Figma Site",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T11:09:34.117Z",
+      "tags": [
+        "TBD by Kai"
+      ],
+      "summary": "Screenshot reference pack captured for website rebuild; rebuild scope/stack pending Kai decision.",
+      "details": {},
+      "urls": {
+        "source": "https://aviationmissionglobal.figma.site/",
+        "drive": "https://drive.google.com/file/d/1xLAvtK0JYU4aJXF-9niutASvcm2-rsJc/view"
+      },
+      "body": "# Aviation Mission Global website rebuild\n\n## Core Concept\nSingle-URL SPA, 8 sections; 67 state captures incl. 9 inbox messages, 9 company profiles. Pack: aviation-mission-global-rebuild-pack.zip (6.8 MB). Every page/function screenshotted desktop 1920x959 with sitemap, function inventory, design system and flags in REBUILD-NOTES.md inside the pack. Mobile/responsive layouts not captured (fixed desktop viewport).\n\n## MVP\n- [ ] Kai confirms rebuild scope, stack, and whether mobile capture pass is needed\n- [ ] Triage per ICM 01_triage before any build\n\n## User Notes\nKai 2026-12-15: screenshot every page and function for a website rebuild."
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-emilkowalski-animate-skill",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-emilkowalski-animate-skill.md",
+      "title": "emilkowalski animate skill",
+      "type": "project",
+      "status": "ready_for_review",
+      "rawStatus": "ready_for_review",
+      "priority": "high",
+      "confidence": "high",
+      "category": "design-asset",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:21:08.972Z",
+      "tags": [
+        "Claude Code/Cursor/Codex/Antigravity Agent Skill",
+        "CSS/WAAPI/Motion"
+      ],
+      "summary": "MIT Agent Skill, pack 65k stars 4.8M installs, 22 skills. Build sequence: should animate? purpose, cheapest tool CSS/WAAPI/Motion, transform/opacity only, <300ms, interruption/exit, reduced-motion. 100+/day keyboard a…",
+      "details": {
+        "startedAt": "2026-12-15 04:15",
+        "completedAt": "2026-12-15 04:20"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1692760295793514/",
+        "repo": "https://github.com/emilkowalski/skills",
+        "drive": "https://drive.google.com/file/d/1XmEkw2gxw1ZlPsCmU0Trzqy-DWmramDO/view"
+      },
+      "body": "# emilkowalski animate skill\n\n## Core Concept\nMIT Agent Skill, pack 65k stars 4.8M installs, 22 skills. Build sequence: should animate? purpose, cheapest tool CSS/WAAPI/Motion, transform/opacity only, <300ms, interruption/exit, reduced-motion. 100+/day keyboard actions never animate.\n- Install: npx skills add emilkowalski/skills --skill animate\n- Repo: https://github.com/emilkowalski/skills\n\n## MVP\n- [ ] Try on LearnX/ktsai UI, read SKILL.md before install (npx, no blind run)\n\n## User Notes\nTell me more about this\n\n## Antigravity Task (Kai approved 2026-12-15)\nInstall animate skill (read SKILL.md first), apply to Hallmark rebuilt page / LearnX UI demo, <300ms transform/opacity, reduced-motion, report animations added and rejected.\n\n## Build Log\n- **Upstream Audit & Safe Install:** Verified `https://github.com/emilkowalski/skills` (MIT License, 65,379 stars, 22 skills). Read `skills/animate/SKILL.md` (12,176 bytes) and `skills/animate/RECIPES.md` (8,060 bytes) prior to installation — pure Markdown, zero executable scripts. Installed directly into `~/AntigravityWork/.agents/skills/animate/` (no blind `npx` run).\n- **Generated Workspace (`~/AntigravityWork/projects/emilkowalski-animate-skill/`):**\n  - `IMPLEMENTATION_PLAN.md` — Source reference, architecture, MVP checklist, and verification criteria.\n  - `package.json`, `.env.example`, `server.js` — Zero-dependency ESM Node static server (`npm start` on `http://127.0.0.1:4173`).\n  - `public/index.html`, `public/styles.css`, `public/app.js` — Runnable LearnX / Hallmark Rebuilt UI Motion Demo implementing CSS transitions, `@starting-style`, WAAPI, `<300ms` compositor-only motion, `prefers-reduced-motion`, pointer-gated hover, plus an interactive Motion Inspector Bar (Reduced Motion toggle, `3x` Slow-Mo feel-check, Rapid Toast Burst, Live Gate Event Log).\n  - `scripts/verify-motion.mjs` — Automated Never-Ship CSS/JS linter & syntax verifier (`npm test`).\n  - `ANIMATION_AUDIT.md` & `README.md` — Concise report of animations added vs. rejected, ingredients, and feel-check checklist.\n- **Animations Added (7):** Button press (`160ms`, `scale(0.97)`), trigger-anchored filter popover (`200ms`, `scale(0.95)` + opacity), toolbar tooltips (`125ms` + `0ms` warm `data-instant` handoff), lesson preview modal + backdrop (`250ms`, `scale(0.96)` + opacity), interruptible CSS-transition toast stack (`260ms`, symmetric `translateY(100%)`), WAAPI course grid stagger (`240ms`, `35–45ms` stagger), pointer-gated card hover lift (`180ms`, `translateY(-2px)`). All strictly `<300ms`, `transform`/`opacity` only, with opacity-only `prefers-reduced-motion` fallbacks.\n- **Animations Rejected (3 — 0ms instant):** `Cmd/Ctrl + K` Command Palette (100+/day keyboard shortcut), `ArrowUp`/`ArrowDown` Lesson Syllabus navigation (100+/day key repeat), KPI Metric Numbers (active data must not move for style).\n- **Verification:** `npm test` passed 12/12 Never-Ship checks (max duration `260ms`, zero `transition: all`, zero `scale(0)`, zero `ease-in`, zero ungated hover transforms); live HTTP smoke test returned `200 OK` for `/`, `/styles.css`, `/app.js` and `403` for path traversal probe.\n- **Next Steps:** Run `npm start` inside `~/AntigravityWork/projects/emilkowalski-animate-skill` and open `http://127.0.0.1:4173` to feel-check at `3x` Slow-Mo, test `Cmd/Ctrl + K` and `ArrowUp`/`ArrowDown` instant responses, and toggle Reduced Motion."
+    },
+    {
+      "id": "03_locations/2026-12-15-loc-emirates-bio-farm",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-15-loc-emirates-bio-farm.md",
+      "title": "Emirates Bio Farm",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Farm",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-14T23:57:00.694Z",
+      "tags": [],
+      "summary": "UAE largest organic farm, Al Shuwaib halfway Dubai-Al Ain ~70km, 1-1.5h from Creek Harbour, car only · Daily 9-17 seasonal, Mon-Fri AED 50 Sat AED 75, AED 50 redeemable shop/restaurant (excl holidays), under 3 free",
+      "details": {
+        "city": "Al Ain",
+        "area": "Al Shuwaib"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1928999638462447/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Emirates+Bio+Farm+Al+Shuwaib",
+        "drive": "https://drive.google.com/file/d/1n8zb0Nk3gIgfuawPjZ70aBl5oJr8Umja/view"
+      },
+      "body": "# Emirates Bio Farm\n\n## Highlights\n- UAE largest organic farm, Al Shuwaib halfway Dubai-Al Ain ~70km, 1-1.5h from Creek Harbour, car only\n- Daily 9-17 seasonal, Mon-Fri AED 50 Sat AED 75, AED 50 redeemable shop/restaurant (excl holidays), under 3 free\n- Self-guided fields/greenhouses, animal feeding, train barrel ride, farm shop, Farmer's Table restaurant\n- Sunday brunch AED 140 adult / AED 80 under 12\n- Book: https://www.emiratesbiofarm.com/book-tickets\n- Maps: https://www.google.com/maps/search/?api=1&query=Emirates+Bio+Farm+Al+Shuwaib\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "06_gaming/2026-12-15-game-exodus",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-15-game-exodus.md",
+      "title": "Exodus",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Action RPG",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:03:44.472Z",
+      "tags": [],
+      "summary": "Archetype Entertainment ex-BioWare Ohlen/Karpyshyn, Wizards of Coast, UE5 single-player sci-fi action RPG, PC/PS5/Xbox 7 Apr 2027, free demo Dec 2026 TGA 1h+ · Time dilation core: days mission = decades home, 40k year…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1670147634655453/",
+        "drive": "https://drive.google.com/file/d/1JWSL7LP48jKKnvhL6rA8n2Lp7bjSHWZk/view"
+      },
+      "body": "# Exodus\n\n## Highlights\n- Archetype Entertainment ex-BioWare Ohlen/Karpyshyn, Wizards of Coast, UE5 single-player sci-fi action RPG, PC/PS5/Xbox 7 Apr 2027, free demo Dec 2026 TGA 1h+\n- Time dilation core: days mission = decades home, 40k years future Omega Centauri, Jun Aslan, Matthew McConaughey C.C. Orlev, awakened octopus companion\n- Steam search Exodus Archetype\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-hallmark-skill",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-hallmark-skill.md",
+      "title": "Hallmark design skill",
+      "type": "project",
+      "status": "ready_for_review",
+      "rawStatus": "ready_for_review",
+      "priority": "high",
+      "confidence": "high",
+      "category": "design-asset",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:26:00.025Z",
+      "tags": [
+        "Claude/Codex/Cursor/OpenCode skill",
+        "Node18",
+        "puppeteer-core"
+      ],
+      "summary": "Together AI Nutlope MIT 54-68k stars, refuses AI look, 50 themes deal 3, sloplint real browser 8 widths, floor/reflex/finish gates, audit/redesign. Install npx skills add nutlope/hallmark -g read first. https://github…",
+      "details": {
+        "startedAt": "2026-12-15 04:15",
+        "completedAt": "2026-12-15 04:26"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "repo": "https://github.com/Nutlope/hallmark",
+        "drive": "https://drive.google.com/file/d/1aR-OOHGYE5OXD8-zA2Lz6wxvtye3WjcW/view"
+      },
+      "body": "# Hallmark design skill\n\n## Core Concept\nTogether AI Nutlope MIT 54-68k stars, refuses AI look, 50 themes deal 3, sloplint real browser 8 widths, floor/reflex/finish gates, audit/redesign. Install npx skills add nutlope/hallmark -g read first. https://github.com/Nutlope/hallmark https://usehallmark.com\n\n## MVP\n- [ ] Audit ktsai.space/cognito, try custom theme LearnX\n\n## User Notes\nTell me more about this: This is a big one. New file for each\n\n## Antigravity Task (Kai approved 2026-12-15)\nInstall Hallmark (read SKILL.md first), audit ktsai.space, rebuild one page in a chosen theme, sloplint --render 8 widths, report before/after. No live site edits without Kai approval.\n\n## Build Log\n- **Installed & Verified Hallmark (`Nutlope/hallmark` v2.0.0, MIT, ~70.3k stars, 50 themes):** Audited `SKILL.md`, `install.mjs`, `redesign.md`, and `sloplint-render.mjs` first; ran `refcheck.mjs --errors` (`clean across 101 reference files`); installed payload to `~/AntigravityWork/.agents/skills/hallmark` and `~/.agents/skills/hallmark`.\n- **Target Discovery:** Confirmed `https://ktsai.space/cognito` returns HTTP `404`; Cognito Solution and LearnX live inside the root SPA at `https://ktsai.space`. No live site edits were made.\n- **Before vs After (`sloplint --render`, 8 widths: `320, 375, 414, 768, 1024, 1280, 1440, 1920`):**\n  - **Before (`https://ktsai.space`):** `4 FAIL` (`49a` x3 wrapping specialty buttons, `76` broken `US_Forest_Service_logo.png`), `5 REFLEX` (`39b`, `44c`, `59`, `72`, `77`), `2 WARN` (`58`, `77`).\n  - **After (`site/index.html`, Hallmark `Studio` theme via `theme.mjs deal` + `scaffold`):** `0 FAIL`, `0 REFLEX`, `0 WARN`, `1 NOTE` (`58`, informational under `Banner` posture in `redesign: full`), `0` waivers (1 `WARN 46a` dismissed on record confirming the live `80%` Meta figure).\n- **Generated Workspace (`~/AntigravityWork/projects/hallmark-skill`):**\n  - `IMPLEMENTATION_PLAN.md`, `AUDIT_REPORT.md`, `package.json` (`puppeteer-core`), `.env.example`\n  - `scripts/run-audit.mjs`, `scripts/serve.mjs`\n  - `site/index.html`, `site/styles.css`, `site/tokens.css`, `site/base.css`\n  - `reports/before.txt`, `reports/after.txt`, `reports/before-shots/`, `reports/after-shots/`, `reports/compare.html`\n- **Next Steps:** Run `npm run serve` inside `projects\\hallmark-skill` to inspect the redesigned page (`http://127.0.0.1:4173/`) and visual comparison (`http://127.0.0.1:4173/reports/compare.html`), then approve a custom `LearnX` theme or live deployment if desired."
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-madx-website-rebuild",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-madx-website-rebuild.md",
+      "title": "MADX website rebuild",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "medium",
+      "category": "web-app",
+      "platform": "Figma Site",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T11:09:35.488Z",
+      "tags": [
+        "TBD by Kai"
+      ],
+      "summary": "Screenshot reference pack captured for website rebuild; rebuild scope/stack pending Kai decision.",
+      "details": {},
+      "urls": {
+        "source": "https://madx.figma.site/",
+        "drive": "https://drive.google.com/file/d/1nYf9-VahkZszxUJTjXio_8UyVH0t87_h/view"
+      },
+      "body": "# MADX website rebuild\n\n## Core Concept\nSingle-page lunar-bid simulation, 10-section workspace; 31 captures incl. configurator states. Pack: madx-rebuild-pack.zip (3.7 MB). Every page/function screenshotted desktop 1920x959 with sitemap, function inventory, design system and flags in REBUILD-NOTES.md inside the pack. Mobile/responsive layouts not captured (fixed desktop viewport).\n\n## MVP\n- [ ] Kai confirms rebuild scope, stack, and whether mobile capture pass is needed\n- [ ] Triage per ICM 01_triage before any build\n\n## User Notes\nKai 2026-12-15: screenshot every page and function for a website rebuild."
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-mesh-llm",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-mesh-llm.md",
+      "title": "Mesh LLM",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:08:51.899Z",
+      "tags": [
+        "Rust",
+        "iroh P2P",
+        "OpenAI API localhost:9337"
+      ],
+      "summary": "Apache2 Rust P2P pools GPUs, Skippy layer stage splits 70B+ across machines, OpenAI API. Young Jul2026, curl install read README, public mesh security unaudited prompts to peers. https://github.com/Mesh-LLM/mesh-llm",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "repo": "https://github.com/Mesh-LLM/mesh-llm",
+        "drive": "https://drive.google.com/file/d/1Q1dFCis6O2HfdTgoOcyKHJXXXD0LPMY6/view"
+      },
+      "body": "# Mesh LLM\n\n## Core Concept\nApache2 Rust P2P pools GPUs, Skippy layer stage splits 70B+ across machines, OpenAI API. Young Jul2026, curl install read README, public mesh security unaudited prompts to peers. https://github.com/Mesh-LLM/mesh-llm\n\n## MVP\n- [ ] Private mesh only desktop+laptops, never public mesh private data\n\n## User Notes\nTell me more about this: This is a big one. New file for each"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-meta-model-api",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-meta-model-api.md",
+      "title": "Meta Model API",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook-ad",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:01:27.722Z",
+      "tags": [
+        "OpenAI/Anthropic SDK compatible",
+        "https://api.meta.ai/v1"
+      ],
+      "summary": "Self-serve Muse family API dev.meta.ai, 1M context, OpenAI+Anthropic formats. Spark 1.3 $1.25/$4.25 per 1M (~AED 4.59/15.61), Contributor $0.10/$0.20 (~AED 0.37/0.73) training rights, Wonder $4/$20 (~AED 14.69/73.45),…",
+      "details": {},
+      "urls": {
+        "source": "https://dev.meta.ai/products/meta-model-api/",
+        "drive": "https://drive.google.com/file/d/1ba6Bg6viExTBzXqCOBuSerw0K8mi2ipC/view"
+      },
+      "body": "# Meta Model API\n\n## Core Concept\nSelf-serve Muse family API dev.meta.ai, 1M context, OpenAI+Anthropic formats. Spark 1.3 $1.25/$4.25 per 1M (~AED 4.59/15.61), Contributor $0.10/$0.20 (~AED 0.37/0.73) training rights, Wonder $4/$20 (~AED 14.69/73.45), Ember 1.1 $0.07/$0.35 (~AED 0.26/1.29). Web search $2.50/1k (~AED 9.18).\n- Portal: https://dev.meta.ai/products/meta-model-api/\n\n## MVP\n- [ ] Compare Spark Contributor vs OpenRouter for agent workloads, never Emirates/confidential data on Contributor\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-nanbeige-4-3-33b",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-nanbeige-4-3-33b.md",
+      "title": "Nanbeige4.3-33B",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:08:50.408Z",
+      "tags": [
+        "Apache 2.0",
+        "512K context",
+        "HF"
+      ],
+      "summary": "Chinese BOSS Zhipin Nanbeige Lab dense 33B Apache2 Oct2026, vendor benchmarks lead Qwen3.8-27B/Gemma4-31B most agentic coding Terminal-Bench80.9 DeepSWE65.5, trails SWE-Pro/GDPval/GPQA, no independent eval. Reel misat…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "drive": "https://drive.google.com/file/d/1XSuAX9EcQa0R6rxvBJtptNfEGZjXNXfZ/view"
+      },
+      "body": "# Nanbeige4.3-33B\n\n## Core Concept\nChinese BOSS Zhipin Nanbeige Lab dense 33B Apache2 Oct2026, vendor benchmarks lead Qwen3.8-27B/Gemma4-31B most agentic coding Terminal-Bench80.9 DeepSWE65.5, trails SWE-Pro/GDPval/GPQA, no independent eval. Reel misattributes Nvidia. HF https://huggingface.co/Nanbeige/Nanbeige4.3-33B AWQ INT4 fits 4080 16GB quant.\n\n## MVP\n- [ ] Test AWQ INT4 on RTX4080 vs Qwen coder, verify benchmarks own tasks\n\n## User Notes\nTell me more about this: This is a big one. New file for each"
+    },
+    {
+      "id": "05_movies_tv/nocturne",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "Nocturne.md",
+      "title": "Nocturne",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:04:41.070Z",
+      "tags": [],
+      "summary": "Type: series (2026) · Cast/Director: Liev Schreiber, Zazie Beetz",
+      "details": {
+        "year": "2026",
+        "cast": "Liev Schreiber, Zazie Beetz",
+        "mediaType": "series",
+        "imdbId": "tt26598805"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt26598805/",
+        "drive": "https://drive.google.com/file/d/1fGNN5povyEdJdxoCr34TOGfravJ3_6nL/view"
+      },
+      "body": "# Nocturne\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: series (2026)\n- Cast/Director: Liev Schreiber, Zazie Beetz\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt26598805/"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-nvidia-simready-assets",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-nvidia-simready-assets.md",
+      "title": "NVIDIA SimReady Assets",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "design-asset",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:08:53.535Z",
+      "tags": [
+        "OpenUSD",
+        "PhysX/MuJoCo/Newton",
+        "CC-BY-4.0"
+      ],
+      "summary": "SimReady Central Oct2026 2575 now ~2919 assets 518GB, physics collision/mass/joints varies profile, food522 kitchen179, CC-BY check partner licences. https://huggingface.co/datasets/nvidia/simready-assets search https…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "drive": "https://drive.google.com/file/d/1bDE3SjaC-4ne5KO_KWMqK5KkfDkvX6eJ/view"
+      },
+      "body": "# NVIDIA SimReady Assets\n\n## Core Concept\nSimReady Central Oct2026 2575 now ~2919 assets 518GB, physics collision/mass/joints varies profile, food522 kitchen179, CC-BY check partner licences. https://huggingface.co/datasets/nvidia/simready-assets search https://nvidia-simready-central.hf.space\n\n## MVP\n- [ ] Pull selected assets Blender/WebXR, check licence per asset\n\n## User Notes\nTell me more about this: This is a big one. New file for each"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-openai-skydive",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-openai-skydive.md",
+      "title": "OpenAI Skydive",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "threads",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T11:49:12.275Z",
+      "tags": [
+        "ChatGPT macOS",
+        "GPT-6.1 Terra",
+        "live video screen stream"
+      ],
+      "summary": "Launched 14 Dec 2026, ChatGPT Mac app computer use, live video screen + audio tokens, 17x reaction Default 26x Fastest, OSWorld ~2min vs 11min task, accuracy similar. Pro outside EEA/UK/CH + Business Premium, no Free/…",
+      "details": {},
+      "urls": {
+        "source": "https://www.threads.com/@passivelywealthydad/post/Dg8NNesnzuL",
+        "drive": "https://drive.google.com/file/d/1-qw0o3Y9KouU7lXrXk7pDioM2KjvMy5P/view"
+      },
+      "body": "# OpenAI Skydive\n\n## Core Concept\nLaunched 14 Dec 2026, ChatGPT Mac app computer use, live video screen + audio tokens, 17x reaction Default 26x Fastest, OSWorld ~2min vs 11min task, accuracy similar. Pro outside EEA/UK/CH + Business Premium, no Free/Go/Plus, Windows soon. Usage: Pro100 5h/wk, Pro200 10h, Pro500 25h Default / 2.7h Fastest. No screen/audio saved claimed. Dexter-1 comparison: cloud Mac-only vs local.\n- https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\n\n## MVP\n- [ ] Watch Windows launch + pricing, compare Dexter-1/Antigravity computer use\n\n## User Notes\nNone"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-openduet-openbot",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-openduet-openbot.md",
+      "title": "OpenDuet / OpenBot",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:08:57.760Z",
+      "tags": [
+        "MIT",
+        "Docker Bun Node Postgres AG-UI MCP"
+      ],
+      "summary": "CopilotKit proactive agent template merged into OpenBot skin, morning brief Gmail/Calendar, own container Chromium/workspace/shell, approval gates, routines/skills Slack/Teams. Catch CopilotKit Intelligence cloud memo…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "repo": "https://github.com/CopilotKit/OpenDuet",
+        "drive": "https://drive.google.com/file/d/1vjwz59au6xr3lDohwrJ6CHZ5BaWb3IWZ/view"
+      },
+      "body": "# OpenDuet / OpenBot\n\n## Core Concept\nCopilotKit proactive agent template merged into OpenBot skin, morning brief Gmail/Calendar, own container Chromium/workspace/shell, approval gates, routines/skills Slack/Teams. Catch CopilotKit Intelligence cloud memory required server wont start without key, early no deploy guide. https://github.com/CopilotKit/OpenDuet https://open.bot\n\n## MVP\n- [ ] Compare vs Muse/OpenClaw architecture, self-host test fake account only\n\n## User Notes\nTell me more about this: This is a big one. New file for each"
+    },
+    {
+      "id": "01_projects/2026-12-15-proj-opera-webai",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-15-proj-opera-webai.md",
+      "title": "Opera WebAI",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "web-app",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:08:56.176Z",
+      "tags": [
+        "Opera One Win64/Apple silicon",
+        "Gemma E2B/E4B"
+      ],
+      "summary": "Proposed standard Google/Microsoft backed, sites/extensions call local model Prompt/Decision/Embeddings, opt-in per-site permission, Gemma4 E2B/E4B + embeddinggemma, GX/Neon follow, no Linux/Intel Mac/WinArm. https://…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1740834020341627/",
+        "drive": "https://drive.google.com/file/d/1okZlcx8sk1FwwW8eEOZMVyb1JrhQcgDd/view"
+      },
+      "body": "# Opera WebAI\n\n## Core Concept\nProposed standard Google/Microsoft backed, sites/extensions call local model Prompt/Decision/Embeddings, opt-in per-site permission, Gemma4 E2B/E4B + embeddinggemma, GX/Neon follow, no Linux/Intel Mac/WinArm. https://press.opera.com/2026/10/27/opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers/\n\n## MVP\n- [ ] Prototype LearnX local summarizer/classifier no API cost\n\n## User Notes\nTell me more about this: This is a big one. New file for each"
+    },
+    {
+      "id": "03_locations/2026-12-15-loc-sandwich-sandwich-difc",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-15-loc-sandwich-sandwich-difc.md",
+      "title": "Sandwich Sandwich DIFC",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Sandwich shop",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T00:00:15.619Z",
+      "tags": [],
+      "summary": "Bristol 2010 viral stacked sandwiches, first international shop opened 9 Dec 2026 Marble Walk DIFC opp Circle Cafe, second Greens Jan 2027, delivery Careem only · Southern Fried Chicken AED 50, Rare Roast Beef AED 65,…",
+      "details": {
+        "city": "Dubai",
+        "area": "DIFC Marble Walk"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1487966172772722/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Sandwich+Sandwich+Marble+Walk+DIFC+Dubai",
+        "drive": "https://drive.google.com/file/d/13VvwrQMatqdDWHxsOkvMo2pReb53I8cm/view"
+      },
+      "body": "# Sandwich Sandwich DIFC\n\n## Highlights\n- Bristol 2010 viral stacked sandwiches, first international shop opened 9 Dec 2026 Marble Walk DIFC opp Circle Cafe, second Greens Jan 2027, delivery Careem only\n- Southern Fried Chicken AED 50, Rare Roast Beef AED 65, Posh Fish & Chips AED 55, Scotch egg AED 30, Christmas sandwich seasonal, Chicken Kiev, Tandoori Chicken, sausage roll\n- Maps: https://www.google.com/maps/search/?api=1&query=Sandwich+Sandwich+Marble+Walk+DIFC+Dubai\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "06_gaming/2026-12-15-game-stage-fright",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-15-game-stage-fright.md",
+      "title": "Stage Fright",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op adventure",
+      "platform": "facebook",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-14T23:58:14.689Z",
+      "tags": [],
+      "summary": "Ghost Town Games (Overcooked), publisher Hello Games, PC/Switch/Switch 2 spring 2027, wishlist · 2P co-op online/local split, escape-room puzzles, communication over reflexes, coming-of-age mystery Drew/Blake/Charlie,…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1202637368849329/",
+        "steam": "https://store.steampowered.com/app/3260750/Stage_Fright/",
+        "drive": "https://drive.google.com/file/d/1WG8v3z3Kwf3e5oV_l7PJTLea8ZY2aCYy/view"
+      },
+      "body": "# Stage Fright\n\n## Highlights\n- Ghost Town Games (Overcooked), publisher Hello Games, PC/Switch/Switch 2 spring 2027, wishlist\n- 2P co-op online/local split, escape-room puzzles, communication over reflexes, coming-of-age mystery Drew/Blake/Charlie, Goonies/Stranger Things/Luigi's Mansion\n- Steam: https://store.steampowered.com/app/3260750/Stage_Fright/\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "99_archive/2026-12-15-ref-dubai-list-old-dubai-seafood",
+      "shelf": "99_Archive",
+      "shelfLabel": "Archive",
+      "filename": "2026-12-15-ref-dubai-list-old-dubai-seafood.md",
+      "title": "The Dubai List old Dubai seafood spot (venue unnamed)",
+      "type": "reference",
+      "status": "archived",
+      "rawStatus": "archived",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "tiktok",
+      "created": "2026-12-15",
+      "modifiedAt": "2026-12-15T04:54:34.158Z",
+      "tags": [
+        "tiktok",
+        "dubai",
+        "seafood",
+        "needs-review"
+      ],
+      "summary": "12s TikTok, caption childhood memories old Dubai seafood vintage, venue name not in caption/metadata · Needs Kai screenshot/name to file as location want-to-visit",
+      "details": {},
+      "urls": {
+        "source": "https://www.tiktok.com/@thedubailist/video/7716473038245465396",
+        "drive": "https://drive.google.com/file/d/1EoByIFBKmlbFZNss9y96HY-zB56L15tC/view"
+      },
+      "body": "# The Dubai List old Dubai seafood spot (venue unnamed)\n\n- 12s TikTok, caption childhood memories old Dubai seafood vintage, venue name not in caption/metadata\n- Needs Kai screenshot/name to file as location want-to-visit"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-8th-cafe-margham",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-8th-cafe-margham.md",
+      "title": "8th Cafe, Margham",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cafe",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:26.187Z",
+      "tags": [],
+      "summary": "Desert coffee-and-cars cafe: sports cars, specialty coffee, matcha, Margham Dates Latte · Sun 15:00-02:00, Mon-Thu 15:00-24:00, paved approach",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Margham, E66 Al Ain Road"
+      },
+      "urls": {
+        "source": "https://www.instagram.com/8th.cafe/",
+        "maps": "https://maps.app.goo.gl/LoyoH53PMstq7oLPA",
+        "drive": "https://drive.google.com/file/d/1gQIWR6N5S8UyQWw3QLpiBkrr2yDsG6jB/view"
+      },
+      "body": "# 8th Cafe, Margham\n\n## Highlights & Must-Try\n- Desert coffee-and-cars cafe: sports cars, specialty coffee, matcha, Margham Dates Latte\n- Sun 15:00-02:00, Mon-Thu 15:00-24:00, paved approach\n- Reservations +971 52 889 5665\n- Google Maps: https://maps.app.goo.gl/LoyoH53PMstq7oLPA\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-al-wathba-fossil-dunes",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-al-wathba-fossil-dunes.md",
+      "title": "Al Wathba Fossil Dunes + Salt Lake",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Attraction",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:39.226Z",
+      "tags": [],
+      "summary": "1700+ fossil dunes, salt lake crystal stacks, flamingo wetlands, ~1.5h from Dubai · Google Maps: https://www.google.com/maps/search/?api=1&query=Al+Wathba+Fossil+Dunes+Protected+Area",
+      "details": {
+        "city": "Abu Dhabi, UAE",
+        "area": "Al Wathba"
+      },
+      "urls": {
+        "source": "https://www.nationalgeographic.com/travel/slideshow/paid-content-the-varied-natural-landscapes-of-abu-dhabi",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Al+Wathba+Fossil+Dunes+Protected+Area",
+        "drive": "https://drive.google.com/file/d/1d636HjECAQQRToGiVU_0ooiLqiuMf9JZ/view"
+      },
+      "body": "# Al Wathba Fossil Dunes + Salt Lake\n\n## Highlights & Must-Try\n- 1700+ fossil dunes, salt lake crystal stacks, flamingo wetlands, ~1.5h from Dubai\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Al+Wathba+Fossil+Dunes+Protected+Area\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-alica-port-de-la-mer",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-alica-port-de-la-mer.md",
+      "title": "ALICA Bakery, Port de La Mer",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cafe",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:33.132Z",
+      "tags": [],
+      "summary": "Yacht-terrace bakery, lunch from AED 65, Sun 08:00-20:00, buns sell out early · Google Maps: https://www.google.com/maps/search/?api=1&query=ALICA+Bakery+Port+de+La+Mer+Dubai",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Port de La Mer, Jumeirah 1"
+      },
+      "urls": {
+        "source": "https://duguide.ae/places/alica-bakery-eatery",
+        "maps": "https://www.google.com/maps/search/?api=1&query=ALICA+Bakery+Port+de+La+Mer+Dubai",
+        "drive": "https://drive.google.com/file/d/1cI40ApVbRnDN46mRhXvZm_t6-0pWaOUp/view"
+      },
+      "body": "# ALICA Bakery, Port de La Mer\n\n## Highlights & Must-Try\n- Yacht-terrace bakery, lunch from AED 65, Sun 08:00-20:00, buns sell out early\n- Google Maps: https://www.google.com/maps/search/?api=1&query=ALICA+Bakery+Port+de+La+Mer+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "01_projects/2026-12-14-proj-avatar-creator-blender",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-14-proj-avatar-creator-blender.md",
+      "title": "Avatar Creator for Blender",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "design-asset",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T19:29:12.639Z",
+      "tags": [
+        "Blender 4.5-5.2 Windows",
+        "Rigify"
+      ],
+      "summary": "Hyper-realistic character addon inside Blender: 150+ morphs, 110+ expressions, 50+ hair/beards, 50+ outfits, 100+ skin/overlays, Rigify body+face, FaceWidget wrinkles. Avatar Wrap wraps clean topology onto scans/sculp…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1138036545350640/",
+        "drive": "https://drive.google.com/file/d/1WMABkpjCWKmh4IpLUTyJYg0-51pzG7q-/view"
+      },
+      "body": "# Avatar Creator for Blender\n\n## Core Concept\nHyper-realistic character addon inside Blender: 150+ morphs, 110+ expressions, 50+ hair/beards, 50+ outfits, 100+ skin/overlays, Rigify body+face, FaceWidget wrinkles. Avatar Wrap wraps clean topology onto scans/sculpts/AI meshes, Sync to MetaHuman/Genesis 9. Launch Creator $99 (~AED 364) reg $149 (~AED 547); Wrap $99; Bundle $149 (~AED 547) reg $299 (~AED 1,098). Pre-launch Superhive signup.\n- Site: https://www.avcsuite.com/\n\n## MVP\n- [ ] Compare vs MetaHuman/CC4 for WebXR avatar pipeline, check export/licence terms\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-bab-al-shams-ninive",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-bab-al-shams-ninive.md",
+      "title": "Bab Al Shams - Ninive",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:30.007Z",
+      "tags": [],
+      "summary": "Polished resort desert dining, book ahead · Google Maps: https://www.google.com/maps/search/?api=1&query=Bab+Al+Shams+Desert+Resort+Dubai",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Bab Al Shams Desert Resort, Al Qudra"
+      },
+      "urls": {
+        "source": "https://www.babalshams.com/dine",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Bab+Al+Shams+Desert+Resort+Dubai",
+        "drive": "https://drive.google.com/file/d/1I4_D5AlHVTVGO82xp6HZpSsxKaMVqrEM/view"
+      },
+      "body": "# Bab Al Shams - Ninive\n\n## Highlights & Must-Try\n- Polished resort desert dining, book ahead\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Bab+Al+Shams+Desert+Resort+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-besiege-together",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-besiege-together.md",
+      "title": "Besiege Together",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op physics building",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T12:47:22.351Z",
+      "tags": [],
+      "summary": "Spiderling Studios standalone co-op follow-up, TGA pre-show 10 Dec 2026, PC Steam late 2027, wishlist now, no price · 1-4 players online/LAN + solo, build war machines together, crew them as clumsy knights, procedural…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/2299987383989125/",
+        "steam": "https://store.steampowered.com/app/3352490/Besiege_Together/",
+        "drive": "https://drive.google.com/file/d/1M6eM0oiyMfxEql6U2Gmk11v0fd4JADsM/view"
+      },
+      "body": "# Besiege Together\n\n## Highlights\n- Spiderling Studios standalone co-op follow-up, TGA pre-show 10 Dec 2026, PC Steam late 2027, wishlist now, no price\n- 1-4 players online/LAN + solo, build war machines together, crew them as clumsy knights, procedural castles, loot unlocks parts\n- Steam: https://store.steampowered.com/app/3352490/Besiege_Together/\n- Cartoon gore warning\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-brix-cafe-jumeirah-fishing-harbour",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-brix-cafe-jumeirah-fishing-harbour.md",
+      "title": "BRIX Cafe, Jumeirah Fishing Harbour",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cafe",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:31.595Z",
+      "tags": [],
+      "summary": "Harbour view cafe/dessert bar by 3 Fils team, Tribbiani pastrami, Basque cheesecake · Google Maps: https://www.google.com/maps/search/?api=1&query=BRIX+Cafe+Jumeirah+Fishing+Harbour+Dubai",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Jumeirah Fishing Harbour"
+      },
+      "urls": {
+        "source": "https://www.timeoutdubai.com/food-drink/best-coffee-shops-in-dubai",
+        "maps": "https://www.google.com/maps/search/?api=1&query=BRIX+Cafe+Jumeirah+Fishing+Harbour+Dubai",
+        "drive": "https://drive.google.com/file/d/1TkFmC41NH33-Ywo36cgecwBDrof3MKrR/view"
+      },
+      "body": "# BRIX Cafe, Jumeirah Fishing Harbour\n\n## Highlights & Must-Try\n- Harbour view cafe/dessert bar by 3 Fils team, Tribbiani pastrami, Basque cheesecake\n- Google Maps: https://www.google.com/maps/search/?api=1&query=BRIX+Cafe+Jumeirah+Fishing+Harbour+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "05_movies_tv/buffet-infinity",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "Buffet Infinity.md",
+      "title": "Buffet Infinity",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T13:40:17.577Z",
+      "tags": [],
+      "summary": "Type: movie (2025) · Cast/Director: Kevin Singh, Ahmed Ahmed",
+      "details": {
+        "year": "2025",
+        "cast": "Kevin Singh, Ahmed Ahmed",
+        "mediaType": "movie",
+        "imdbId": "tt37671737"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt37671737/",
+        "drive": "https://drive.google.com/file/d/1WF4Yr5n0iaPoBT4hX-7cPbDnLyEfSMMF/view"
+      },
+      "body": "# Buffet Infinity\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: movie (2025)\n- Cast/Director: Kevin Singh, Ahmed Ahmed\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt37671737/"
+    },
+    {
+      "id": "07_cars/2026-12-14-car-cayenne-gts-motormec-ppi",
+      "shelf": "07_Cars",
+      "shelfLabel": "Cars",
+      "filename": "2026-12-14-car-cayenne-gts-motormec-ppi.md",
+      "title": "Cayenne GTS Motormec PPI",
+      "type": "car",
+      "status": "watching",
+      "rawStatus": "watching",
+      "priority": null,
+      "confidence": "high",
+      "category": "PPI booking",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T10:06:42.921Z",
+      "tags": [],
+      "summary": "Hafeez 2013 Cayenne GTS AED 36,500, 113,000 km, no ACC · Motormec PPI booked Tue 15 Dec 2026 drop-off 11:00, Warehouse 4 Street 22 Al Quoz Industrial 3, advisor Rafid [phone redacted], ref [redacted]",
+      "details": {},
+      "urls": {
+        "drive": "https://drive.google.com/file/d/17QO83Mrm_MPdsmqRykj1q2GZ-GuvmrmF/view"
+      },
+      "body": "# Cayenne GTS Motormec PPI\n\n## Highlights\n- Hafeez 2013 Cayenne GTS AED 36,500, 113,000 km, no ACC\n- Motormec PPI booked Tue 15 Dec 2026 drop-off 11:00, Warehouse 4 Street 22 Al Quoz Industrial 3, advisor Rafid [phone redacted], ref [redacted]\n- Booking: [booking link redacted]\n\n## User Notes\nNo we using motormec"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-code-vein",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-code-vein.md",
+      "title": "CODE VEIN",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:47.204Z",
+      "tags": [],
+      "summary": "07:52 Online co-op 2 players, summon friend through most of game, anime Souls-like · Price: USD 7.99 (approx AED 29), was USD 79.99 (approx AED 294), -90% checked 14 Dec 2026",
+      "details": {
+        "price": "USD 7.99 (approx AED 29), was USD 79.99 (approx AED 294), -90% checked 14 Dec 2026"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/678960/CODE_VEIN/",
+        "steam": "https://store.steampowered.com/app/678960/CODE_VEIN/",
+        "drive": "https://drive.google.com/file/d/1VQ8Jb-crnJV9e8InVh1pM9EI8w5knfe2/view"
+      },
+      "body": "# CODE VEIN\n\n## Highlights\n- 07:52 Online co-op 2 players, summon friend through most of game, anime Souls-like\n- Price: USD 7.99 (approx AED 29), was USD 79.99 (approx AED 294), -90% checked 14 Dec 2026\n- Store: https://store.steampowered.com/app/678960/CODE_VEIN/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-codename-rain",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-codename-rain.md",
+      "title": "Codename: Rain",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Action-puzzle adventure",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T11:03:05.594Z",
+      "tags": [],
+      "summary": "UNBOUND (Shinji Mikami studio) / SHIFT UP, revealed TGA 11 Dec 2026, director Alessandro Silvestri (Psycho Break/Ghostwire UI) · Girl in surreal darkness, sound lights environment: drop crate/piano echo reveals path,…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/29034305972932634/",
+        "drive": "https://drive.google.com/file/d/10ouwACVWjpLuD8hKqnO0iLC6uHHuSESK/view"
+      },
+      "body": "# Codename: Rain\n\n## Highlights\n- UNBOUND (Shinji Mikami studio) / SHIFT UP, revealed TGA 11 Dec 2026, director Alessandro Silvestri (Psycho Break/Ghostwire UI)\n- Girl in surreal darkness, sound lights environment: drop crate/piano echo reveals path, sound also draws enemies (tuning-fork head)\n- Platforms/release TBA, in development; sibling LUFONA 2027 PC/PS5/Xbox/Switch2, Project Sanguis Mikami horror\n- Press: https://www.gamespress.com/SHIFT-UP-AND-UNBOUND-UNVEIL-THREE-NEW-GAMES-AT-THE-GAME-AWARDS\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "02_shopping/2026-12-14-shop-colgate-harry-potter-sorting-hat",
+      "shelf": "02_Shopping",
+      "shelfLabel": "Shopping",
+      "filename": "2026-12-14-shop-colgate-harry-potter-sorting-hat.md",
+      "title": "Colgate Harry Potter Sorting Hat Toothpaste 100g",
+      "type": "shopping",
+      "status": "wishlist",
+      "rawStatus": "wishlist",
+      "priority": null,
+      "confidence": "high",
+      "category": "Oral care novelty",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T18:16:42.661Z",
+      "tags": [],
+      "summary": "Orange translucent mint gel with black Sorting Hat-shaped cooling strips inside · Chemist Warehouse AU AUD 7.49 (~AED 18); SG SGD 5.95 (~AED 17); HK HKD 39.90 (~AED 19); India INR 178 (~AED 7)",
+      "details": {
+        "price": "AUD 7.49 (~AED 18) Chemist Warehouse AU, was AUD 10",
+        "brand": "Colgate"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/2058085781432763/",
+        "drive": "https://drive.google.com/file/d/15KpmxxRntmUqDGviOF-bqj4cgAHzbl5S/view"
+      },
+      "body": "# Colgate Harry Potter Sorting Hat Toothpaste 100g\n\n## Key Specs & Why I Saved It\n- Orange translucent mint gel with black Sorting Hat-shaped cooling strips inside\n- Chemist Warehouse AU AUD 7.49 (~AED 18); SG SGD 5.95 (~AED 17); HK HKD 39.90 (~AED 19); India INR 178 (~AED 7)\n- No UAE listing found 2026-12-14\n- Link: https://www.chemistwarehouse.com.au/buy/173762/colgate-toothpaste-harry-potter-sorting-hat-100g\n\n## Notes\nTell me more about this"
+    },
+    {
+      "id": "01_projects/2026-12-14-proj-craft-anything",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-14-proj-craft-anything.md",
+      "title": "Craft Anything",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "low",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T19:32:52.028Z",
+      "tags": [
+        "Rust",
+        "Claude Code",
+        "MCP",
+        "React"
+      ],
+      "summary": "Open-source clean-room engine (Rust, MIT/Apache-2.0, storytold/ArtCraft, Oct 2026) studies website/app/game, coding agent (Claude Code first, own sign-in) builds own version, checks vs original (web 3 widths, game sel…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/29482692084758140/",
+        "repo": "https://github.com/storytold/craft-anything",
+        "drive": "https://drive.google.com/file/d/1RDkQ93XeXk1ccPL8ozFUtpdPgprCfNPY/view"
+      },
+      "body": "# Craft Anything\n\n## Core Concept\nOpen-source clean-room engine (Rust, MIT/Apache-2.0, storytold/ArtCraft, Oct 2026) studies website/app/game, coding agent (Claude Code first, own sign-in) builds own version, checks vs original (web 3 widths, game self-test), refines. 320 tools as CLI+MCP. Installers Win/macOS/Linux or cargo Rust 1.97+.\n- Repo: https://github.com/storytold/craft-anything\n\n## MVP\n- [ ] Read README, test rebuild own site (ktsai.space) clean-room only, watch IP/ToS on third-party clones\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-darksiders-genesis",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-darksiders-genesis.md",
+      "title": "Darksiders Genesis",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:53.417Z",
+      "tags": [],
+      "summary": "35:59 Local + online co-op 2 players, War + Strife, isometric · Price: USD 4.49 (approx AED 16), was USD 29.99 (approx AED 110), -85% checked 14 Dec 2026",
+      "details": {
+        "price": "USD 4.49 (approx AED 16), was USD 29.99 (approx AED 110), -85% checked 14 Dec 2026"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/710920/Darksiders_Genesis/",
+        "steam": "https://store.steampowered.com/app/710920/Darksiders_Genesis/",
+        "drive": "https://drive.google.com/file/d/1YGxuW32A2kB3DmUVkAqNIaaAJqyk1LlC/view"
+      },
+      "body": "# Darksiders Genesis\n\n## Highlights\n- 35:59 Local + online co-op 2 players, War + Strife, isometric\n- Price: USD 4.49 (approx AED 16), was USD 29.99 (approx AED 110), -85% checked 14 Dec 2026\n- Store: https://store.steampowered.com/app/710920/Darksiders_Genesis/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-diablo-3",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-diablo-3.md",
+      "title": "Diablo III",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:50.270Z",
+      "tags": [],
+      "summary": "14:07 Local co-op console, online up to 4, NOT on Steam - Battle.net/console · Price: No Steam version; Battle.net PC / console Eternal Collection",
+      "details": {
+        "price": "No Steam version; Battle.net PC / console Eternal Collection"
+      },
+      "urls": {
+        "source": "https://us.shop.battle.net/en-us/product/diablo-iii",
+        "drive": "https://drive.google.com/file/d/1nfjpv6zRFgduuN-kngvFm2z5pScR-Qlv/view"
+      },
+      "body": "# Diablo III\n\n## Highlights\n- 14:07 Local co-op console, online up to 4, NOT on Steam - Battle.net/console\n- Price: No Steam version; Battle.net PC / console Eternal Collection\n- Store: https://us.shop.battle.net/en-us/product/diablo-iii\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "05_movies_tv/dig",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "Dig.md",
+      "title": "Dig",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T13:37:25.613Z",
+      "tags": [],
+      "summary": "Type: series (2026) · Cast/Director: Amy Poehler, Geraldine Viswanathan",
+      "details": {
+        "year": "2026",
+        "cast": "Amy Poehler, Geraldine Viswanathan",
+        "mediaType": "series",
+        "imdbId": "tt36843594"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt36843594/",
+        "drive": "https://drive.google.com/file/d/1YuW3SBvWbVnzIXQsxgCH-bHxLGWeD5Wl/view"
+      },
+      "body": "# Dig\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: series (2026)\n- Cast/Director: Amy Poehler, Geraldine Viswanathan\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt36843594/"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-fury-unleashed",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-fury-unleashed.md",
+      "title": "Fury Unleashed",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:51.834Z",
+      "tags": [],
+      "summary": "32:16 Local + online co-op 2 players, comic roguelite run-and-gun · Price: USD 19.99 (approx AED 73) checked 14 Dec 2026",
+      "details": {
+        "price": "USD 19.99 (approx AED 73) checked 14 Dec 2026"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/465200/Fury_Unleashed/",
+        "steam": "https://store.steampowered.com/app/465200/Fury_Unleashed/",
+        "drive": "https://drive.google.com/file/d/1rOdCfKulzxCWefeycy6OGkNxrvc5lVx8/view"
+      },
+      "body": "# Fury Unleashed\n\n## Highlights\n- 32:16 Local + online co-op 2 players, comic roguelite run-and-gun\n- Price: USD 19.99 (approx AED 73) checked 14 Dec 2026\n- Store: https://store.steampowered.com/app/465200/Fury_Unleashed/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-godfall",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-godfall.md",
+      "title": "Godfall Ultimate Edition",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:45.698Z",
+      "tags": [],
+      "summary": "03:40 Online co-op up to 3 players, looter-slasher · Price: USD 9.99 (approx AED 37), was USD 39.99 (approx AED 147), -75% checked 14 Dec 2026 US store",
+      "details": {
+        "price": "USD 9.99 (approx AED 37), was USD 39.99 (approx AED 147), -75% checked 14 Dec 2026 US store"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/928960/Godfall_Ultimate_Edition/",
+        "steam": "https://store.steampowered.com/app/928960/Godfall_Ultimate_Edition/",
+        "drive": "https://drive.google.com/file/d/1nbH14qSBpZubRHCIOChP0EnLwuXy8IO8/view"
+      },
+      "body": "# Godfall Ultimate Edition\n\n## Highlights\n- 03:40 Online co-op up to 3 players, looter-slasher\n- Price: USD 9.99 (approx AED 37), was USD 39.99 (approx AED 147), -75% checked 14 Dec 2026 US store\n- Store: https://store.steampowered.com/app/928960/Godfall_Ultimate_Edition/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-green-trend-landscape-warsan",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-green-trend-landscape-warsan.md",
+      "title": "Green Trend Landscape, Warsan 3",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Attraction",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:23:54.192Z",
+      "tags": [],
+      "summary": "Public plant nursery, free entry + parking, koi/natural ponds, walking paths, cafe · Centerpiece claimed 2,500-year-old Spanish olive tree; specimen palms, cactus, birds/farm animals (some visitors note small bird cages)",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Warsan 3"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1566848738613831/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Green+Trend+Landscape+Warsan+3+Dubai",
+        "drive": "https://drive.google.com/file/d/1AVMcXr4PBIa_NzlsRDSI4bxiuNL61U7Q/view"
+      },
+      "body": "# Green Trend Landscape, Warsan 3\n\n## Highlights & Must-Try\n- Public plant nursery, free entry + parking, koi/natural ponds, walking paths, cafe\n- Centerpiece claimed 2,500-year-old Spanish olive tree; specimen palms, cactus, birds/farm animals (some visitors note small bird cages)\n- Hours approx daily 07:00-19:30 (Fri to 20:30), sources vary - confirm before going; +971 56 815 3522\n- Warsan plant souq district between E44/E611, ~25 min from Creek Harbour\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Green+Trend+Landscape+Warsan+3+Dubai\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "05_movies_tv/harry-potter",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "Harry Potter.md",
+      "title": "Harry Potter",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T18:21:58.048Z",
+      "tags": [],
+      "summary": "Type: series (2026) · Cast/Director: Arabella Stanton, Dominic McLaughlin",
+      "details": {
+        "year": "2026",
+        "cast": "Arabella Stanton, Dominic McLaughlin",
+        "mediaType": "series",
+        "imdbId": "tt13918446"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt13918446/",
+        "drive": "https://drive.google.com/file/d/1rLapQpm8jcOdm9j2mEPCVnC2XZT0FWA8/view"
+      },
+      "body": "# Harry Potter\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: series (2026)\n- Cast/Director: Arabella Stanton, Dominic McLaughlin\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt13918446/"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-hela-of-mice-and-magic",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-hela-of-mice-and-magic.md",
+      "title": "Hela: Of Mice & Magic",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op adventure",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:24:07.350Z",
+      "tags": [],
+      "summary": "Cozy 3D co-op adventure, Windup Games, released 1 Dec 2026 PC/PS5/Xbox Series/Switch 2, day one Game Pass · Mouse familiar in northern-Sweden forest, gather/brew potions, restore creatures, no combat, rope/grapple tra…",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/2442463826580320/",
+        "steam": "https://store.steampowered.com/search/?term=Hela+Of+Mice+and+Magic",
+        "drive": "https://drive.google.com/file/d/1OTTuyU2A1QGdZD8RD7SNl50ZBOL_BEAW/view"
+      },
+      "body": "# Hela: Of Mice & Magic\n\n## Highlights\n- Cozy 3D co-op adventure, Windup Games, released 1 Dec 2026 PC/PS5/Xbox Series/Switch 2, day one Game Pass\n- Mouse familiar in northern-Sweden forest, gather/brew potions, restore creatures, no combat, rope/grapple traversal\n- Solo (Shade copies), 2P split-screen, 4P online cross-play, Remote Play Together\n- USD 29.99 (approx AED 110), Steam launch -15% USD 25.49 (approx AED 94) until 15 Dec 2026\n- Metacritic 76, IGN 8/10; Steam Mixed ~69% positive - bugs/performance, repetitive loop, rope jank\n- Steam: https://store.steampowered.com/search/?term=Hela+Of+Mice+and+Magic\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "01_projects/2026-12-14-proj-icm-architect",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-14-proj-icm-architect.md",
+      "title": "icm-architect",
+      "type": "project",
+      "status": "ready_for_review",
+      "rawStatus": "ready_for_review",
+      "priority": "high",
+      "confidence": "high",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-15T06:24:00.108Z",
+      "tags": [
+        "Agent Skill",
+        "Markdown",
+        "AGENTS.md"
+      ],
+      "summary": "Open Agent Skill (MIT) building/restructuring workspaces using Interpretable Context Methodology: numbered folders = sequencing, hierarchy = context scoping, Markdown = state, replacing orchestration code. Build + Res…",
+      "details": {
+        "startedAt": "2026-12-15 04:42",
+        "completedAt": "2026-12-15 04:47"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/2462285307846107/",
+        "repo": "https://github.com/cognitonow/icm-architect-eval",
+        "drive": "https://drive.google.com/file/d/12hgN7ZhPAyAia2kshc45y4bpSvXe4xrq/view"
+      },
+      "body": "# icm-architect\n\n## Core Concept\nOpen Agent Skill (MIT) building/restructuring workspaces using Interpretable Context Methodology: numbered folders = sequencing, hierarchy = context scoping, Markdown = state, replacing orchestration code. Build + Restructure modes, check per step, zero-memory walk test. Works Codex/Gemini CLI/Claude Code/Cursor. Paper arXiv:2603.16021 Van Clief & McDermott.\n- Repo: https://github.com/RinDig/icm-architect\n- Methodology: https://github.com/RinDig/Interpretable-Context-Methodology\n\n## MVP\n- [x] Evaluate against Kai Intake/Obsidian PARA structure before adopting\n\n## User Notes\nTell me more about this\n\n## Antigravity Task (Kai approved 2026-12-15)\nAudit `RinDig/icm-architect` (read `SKILL.md`, references, templates, and Python scripts first), evaluate ICM against Kai's live `Vault/Intake` and `Obsidian-Brain` (PARA) structures without mutating existing Drive folders, build a reusable ICM audit/walk-test tool and dry-run hybrid Intake workspace prototype in a private cloud GitHub repo, verify with automated tests, and report concrete adoption recommendations.\n\n## Build Log\n- **Upstream Security & Architecture Audit (`RinDig/icm-architect`, MIT, 12,406 stars):** Inspected all 24 upstream files (`SKILL.md`, 4 `references/*`, 14 `assets/templates/*`, and all 4 Python scripts `index.py`, `links.py`, `quotes.py`, `viz.py`). Confirmed 100% Python stdlib only, isolated-mode (`python -I`), zero subprocess/eval/network calls in Python (note: generated `viz.html` references `cdn.jsdelivr.net` for Cytoscape/Marked in browser).\n- **Live Google Drive Baseline (Read-Only, Zero Folder Mutations):**\n  - **`Vault/Intake` (2/10 ICM baseline across 67 `.md` files):** Strong YAML frontmatter (`67/67` have `type:`, `63/67` have `status:`), but lacks root `AGENTS.md`/`CONTEXT.md`, `_index.md` catalogs, `_shared/` factory rules, and `_templates/`; mixes 17 `needs_triage` records with 3 executed tasks in `01_Projects/`; has 2 empty speculative folders (`08_Health_Fitness`, `09_Music`) and schema/naming drift in `05_Movies_TV/` (4 files missing `status:`).\n  - **`Obsidian-Brain` (1/10 ICM baseline):** 5 empty PARA folders (`02-Dossiers`, `10-People`, `20-Projects`, `30-Concepts`, `99-Archive`), root naming drift (`20-Projects` vs `20_Area`, `30-Concepts` vs `30_Resources`, `99-Archive` vs `99-System`), hand-curated `!!INDEX.md` 7 months stale (`2026-05-09`), and 4 overlapping shelves duplicating `Vault/Intake` items (plus 5 internal duplicate note pairs).\n- **Recommendation — Hybrid Adoption:** Adopt ICM's **Umbrella Record Library + 3-Stage Project Pipeline** for `Vault/Intake/` (additive Phase 1 requires zero folder renames); keep Obsidian PARA for compiled evergreen reference in `Obsidian-Brain/`; keep `antigravity-os/` Python services for async Telegram polling, cron daemons, and MCP bridges.\n- **Cloud Repository (`https://github.com/cognitonow/icm-architect-eval`, private, commit `4bd14c8`):**\n  - `UPSTREAM_AUDIT.md`, `EVALUATION_REPORT.md`, `IMPLEMENTATION_PLAN.md`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`\n  - `data/vault-telemetry-2026-12-15.json` (sanitized counts/keys only, zero private note bodies)\n  - `scripts/icm-audit.mjs` (zero-dependency 10-invariant + `<8,000`-token stage budget auditor CLI) & `scripts/verify.mjs`\n  - `prototype/icm-vault-intake/` (dry-run hybrid workspace with vendored MIT `_tools/index.py` & `_tools/links.py`, `_meta/schema.md`, `_shared/approval-rules.md`, 3 `_templates/`, `01_projects/` + 3 stage contracts, `03_locations/`)\n  - `reports/audit-summary.md` (before/after scorecard)\n- **Verification:** `npm test` passed `6/6` checks (exit code `0`): upstream `links.py` verified `15 files, 27 links and inputs checked, 0 broken`; `index.py` deterministically generated `_index.md` for all shelves; `icm-audit.mjs` scored `10/10` ICM invariants on `prototype/icm-vault-intake/` with max step context load `1,331` est. tokens (`16.6%` of the `8,000`-token budget).\n- **Next Steps:** Review `EVALUATION_REPORT.md` in `cognitonow/icm-architect-eval` and approve Phase-1 additive rollout (dropping `AGENTS.md`, `CONTEXT.md`, `_meta/`, `_shared/`, `_templates/`, `_tools/`, and generated `_index.md` into live `Vault/Intake/` without renaming any existing folders).\n- **Phase-1 Additive Rollout Applied to Live `Vault/Intake/` (`2026-12-15 10:23` UTC+4, Kai approved intake-only scope):**\n  - Added root `AGENTS.md`, `CLAUDE.md` (`@AGENTS.md`), `GEMINI.md` (`@./AGENTS.md`), `CONTEXT.md`.\n  - Added factory folders `_meta/schema.md`, `_shared/approval-rules.md`, `_templates/` (7 shelf starters), and `_tools/` (audited MIT `index.py`, `links.py`, `UPSTREAM-LICENSE`).\n  - Added `01_Projects/CONTEXT.md` + `01_Projects/stages/{01_triage,02_build,03_verify}/{CONTEXT.md,output/}` and generated `_index.md` across all 7 populated shelves (`01_Projects`, `02_Shopping`, `03_Locations`, `04_Recipes`, `05_Movies_TV`, `06_Gaming`, `07_Cars`).\n  - Verified full live tree before upload via `python3 -I _tools/links.py --skip 99_Archive`: `83 files, 95 links and inputs checked, 0 broken`.\n  - Left all existing folder names, Drive IDs, `Obsidian-Brain/`, and `antigravity-os/` completely untouched."
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-kiza-difc",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-kiza-difc.md",
+      "title": "KIZA, DIFC",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:24.932Z",
+      "tags": [],
+      "summary": "Shisanyama all-you-can-eat African BBQ Sat-Sun 12:00-19:00 AED 250pp (kids AED 150), 2.5h · T-bone, lamb chops, boerewors, chicken sosaties, chakalaka & pap, mielie, jollof",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Emirates Financial Towers, DIFC"
+      },
+      "urls": {
+        "source": "https://kiza.ae/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=KIZA+Restaurant+Emirates+Financial+Towers+DIFC",
+        "drive": "https://drive.google.com/file/d/1lYiHJAviRxtEkaQqTMNcD2BqiS3pB1OS/view"
+      },
+      "body": "# KIZA, DIFC\n\n## Highlights & Must-Try\n- Shisanyama all-you-can-eat African BBQ Sat-Sun 12:00-19:00 AED 250pp (kids AED 150), 2.5h\n- T-bone, lamb chops, boerewors, chicken sosaties, chakalaka & pap, mielie, jollof\n- Book 04 453 9038 / +971 50 194 0736\n- Google Maps: https://www.google.com/maps/search/?api=1&query=KIZA+Restaurant+Emirates+Financial+Towers+DIFC\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-limited-al-qudra",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-limited-al-qudra.md",
+      "title": "Limited, Al Qudra Lakes",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cafe",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:27.463Z",
+      "tags": [],
+      "summary": "Lakeside desert decks, flamingos, Bound Burgers/Sillage/Stuffed Buns · 2026 season dates/hours unconfirmed - check Instagram before driving",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Al Qudra Lakes, Al Marmoom"
+      },
+      "urls": {
+        "source": "https://www.instagram.com/limited.dubai/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Limited+Al+Qudra+Lakes+Dubai",
+        "drive": "https://drive.google.com/file/d/19ze1m0Sx2IHx6_RLlqfqiB2x319Kol8F/view"
+      },
+      "body": "# Limited, Al Qudra Lakes\n\n## Highlights & Must-Try\n- Lakeside desert decks, flamingos, Bound Burgers/Sillage/Stuffed Buns\n- 2026 season dates/hours unconfirmed - check Instagram before driving\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Limited+Al+Qudra+Lakes+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-liwa-empty-quarter",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-liwa-empty-quarter.md",
+      "title": "Liwa / Empty Quarter",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Attraction",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:36.180Z",
+      "tags": [],
+      "summary": "UAE most beautiful desert, Tal Moreeb dune, Qasr Al Sarab · Liwa Festival 11 Dec 2026-2 Jan 2027, ~3.5-4h from Dubai, overnight",
+      "details": {
+        "city": "Abu Dhabi, UAE",
+        "area": "Liwa Oasis, Al Dhafra"
+      },
+      "urls": {
+        "source": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-outdoor-guide-winter-2026-desert-island-mountains",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Tal+Moreeb+Liwa",
+        "drive": "https://drive.google.com/file/d/1QFYH-v_kdiyuMcPsBahK7WFkBquxlBXf/view"
+      },
+      "body": "# Liwa / Empty Quarter\n\n## Highlights & Must-Try\n- UAE most beautiful desert, Tal Moreeb dune, Qasr Al Sarab\n- Liwa Festival 11 Dec 2026-2 Jan 2027, ~3.5-4h from Dubai, overnight\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Tal+Moreeb+Liwa\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-lysward",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-lysward.md",
+      "title": "Lysward",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Survival",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T18:17:42.251Z",
+      "tags": [],
+      "summary": "Snowcastle Games, PC Steam TBA, free demo now · Tidally locked desert, sun never sets, burn alive in ~5-8s in open, shadow-hop",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/2214888239126884/",
+        "steam": "https://store.steampowered.com/app/2994600/Lysward",
+        "drive": "https://drive.google.com/file/d/10a5HgQIHKFnwyDy31sc7h3Y97vl-HCkQ/view"
+      },
+      "body": "# Lysward\n\n## Highlights\n- Snowcastle Games, PC Steam TBA, free demo now\n- Tidally locked desert, sun never sets, burn alive in ~5-8s in open, shadow-hop\n- Sun powers Amri arm device: Tremor shatter/blast, grow trees, purify water; base building, Icarus speeder, hunger/thirst, sandstorms\n- Steam: https://store.steampowered.com/app/2994600/Lysward\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-mleiha-fossil-rock",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-mleiha-fossil-rock.md",
+      "title": "Mleiha / Fossil Rock",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Attraction",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:37.595Z",
+      "tags": [],
+      "summary": "Orange dunes + rocky ridge, 70M-year fossils, Bronze Age tombs, stargazing · Moon Retreat glamping, Common Cafe Al Faya nearby, 60-90 min from Dubai",
+      "details": {
+        "city": "Sharjah, UAE",
+        "area": "Mleiha, E102 Sharjah-Kalba Road"
+      },
+      "urls": {
+        "source": "https://www.timeoutabudhabi.com/attractions/uae-nature-mountains-deserts",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Fossil+Rock+Mleiha+Sharjah",
+        "drive": "https://drive.google.com/file/d/1ESEP8-QL-YIZNxRACPCE1SAeef693Jl3/view"
+      },
+      "body": "# Mleiha / Fossil Rock\n\n## Highlights & Must-Try\n- Orange dunes + rocky ridge, 70M-year fossils, Bronze Age tombs, stargazing\n- Moon Retreat glamping, Common Cafe Al Faya nearby, 60-90 min from Dubai\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Fossil+Rock+Mleiha+Sharjah\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-one-degree-mushrif",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-one-degree-mushrif.md",
+      "title": "One Degree, Mushrif National Park",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Cafe",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:28.724Z",
+      "tags": [],
+      "summary": "Closest desert cafe, ghaf trees, daily 17:00-24:00 · Google Maps: https://www.google.com/maps/search/?api=1&query=One+Degree+Cafe+Mushrif+National+Park+Dubai",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Mushrif National Park"
+      },
+      "urls": {
+        "source": "https://www.instagram.com/onedegree.ae/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=One+Degree+Cafe+Mushrif+National+Park+Dubai",
+        "drive": "https://drive.google.com/file/d/1BP-3X7VP67hhOt4t-_JwEnh4eK2tnuzp/view"
+      },
+      "body": "# One Degree, Mushrif National Park\n\n## Highlights & Must-Try\n- Closest desert cafe, ghaf trees, daily 17:00-24:00\n- Google Maps: https://www.google.com/maps/search/?api=1&query=One+Degree+Cafe+Mushrif+National+Park+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-orfali-bros",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-orfali-bros.md",
+      "title": "Orfali Bros",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "web",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:11:34.614Z",
+      "tags": [],
+      "summary": "Michelin-starred Syrian, Sunday lunch set AED 295pp · Google Maps: https://www.google.com/maps/search/?api=1&query=Orfali+Bros+Al+Wasl+Road+Dubai",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Al Wasl Road, Jumeirah 1"
+      },
+      "urls": {
+        "source": "https://www.google.com/maps/search/?api=1&query=Orfali+Bros+Al+Wasl+Road+Dubai",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Orfali+Bros+Al+Wasl+Road+Dubai",
+        "drive": "https://drive.google.com/file/d/111x8mduqMFyMojdb5n4gvZU9UMRfkXDI/view"
+      },
+      "body": "# Orfali Bros\n\n## Highlights & Must-Try\n- Michelin-starred Syrian, Sunday lunch set AED 295pp\n- Google Maps: https://www.google.com/maps/search/?api=1&query=Orfali+Bros+Al+Wasl+Road+Dubai\n\n## User Notes\nFiled 2026-12-14 at Kai request (discussed 2026-12-13 desert/lunch planning)"
+    },
+    {
+      "id": "05_movies_tv/school-meals-time",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "School Meals Time.md",
+      "title": "School Meals Time",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T18:25:37.940Z",
+      "tags": [],
+      "summary": "Type: series (2019) · Cast/Director: Hayato Ichihara, Maiko Itô",
+      "details": {
+        "year": "2019",
+        "cast": "Hayato Ichihara, Maiko Itô",
+        "mediaType": "series",
+        "imdbId": "tt11569120"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt11569120/",
+        "drive": "https://drive.google.com/file/d/11kHxMk-shIqylKTNk5SBLe4i-u4K8tTw/view"
+      },
+      "body": "# School Meals Time\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: series (2019)\n- Cast/Director: Hayato Ichihara, Maiko Itô\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt11569120/"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-stranger-of-paradise",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-stranger-of-paradise.md",
+      "title": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:54.908Z",
+      "tags": [],
+      "summary": "38:50 Online co-op up to 3, almost entire main story, Nioh-style · Price: USD 39.99 (approx AED 147) checked 14 Dec 2026",
+      "details": {
+        "price": "USD 39.99 (approx AED 147) checked 14 Dec 2026"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/1358700/",
+        "steam": "https://store.steampowered.com/app/1358700/",
+        "drive": "https://drive.google.com/file/d/18TdcYZgtNIfUFAB3RVa5Bu1RdYTrf7AU/view"
+      },
+      "body": "# STRANGER OF PARADISE FINAL FANTASY ORIGIN\n\n## Highlights\n- 38:50 Online co-op up to 3, almost entire main story, Nioh-style\n- Price: USD 39.99 (approx AED 147) checked 14 Dec 2026\n- Store: https://store.steampowered.com/app/1358700/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-tayo-mangroves-abu-dhabi",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-tayo-mangroves-abu-dhabi.md",
+      "title": "TAYO, The Mangroves Abu Dhabi",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:23:32.265Z",
+      "tags": [],
+      "summary": "Poolside Mediterranean-Japanese: crudo, tartare, premium sushi, grilled dishes, raw bar · Daily 10:00-23:00, outdoor seating over water/mangroves, specialty coffee served to table",
+      "details": {
+        "city": "Abu Dhabi, UAE",
+        "area": "Eastern Mangroves"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/2550544818689802/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=The+Mangroves+Abu+Dhabi+LXR+Eastern+Mangroves",
+        "drive": "https://drive.google.com/file/d/1IZJ08POUiLW1BceemG7HA_JelzBdbWmc/view"
+      },
+      "body": "# TAYO, The Mangroves Abu Dhabi\n\n## Highlights & Must-Try\n- Poolside Mediterranean-Japanese: crudo, tartare, premium sushi, grilled dishes, raw bar\n- Daily 10:00-23:00, outdoor seating over water/mangroves, specialty coffee served to table\n- Hotel opened 26 Nov 2026, Hilton LXR debut in Abu Dhabi (ex-Anantara Eastern Mangroves); also Lilia Levantine brasserie, Diya lobby/afternoon tea\n- Reel by Explore With Me 13 Dec 2026 (coffee only, food untried)\n- Site: https://www.hilton.com/en/hotels/auhptol-the-mangroves-abu-dhabi/dining/\n- Google Maps: https://www.google.com/maps/search/?api=1&query=The+Mangroves+Abu+Dhabi+LXR+Eastern+Mangroves\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "05_movies_tv/the-afterparty",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "The Afterparty.md",
+      "title": "The Afterparty",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T13:46:28.283Z",
+      "tags": [],
+      "summary": "Type: series (2022) · Cast/Director: Tiffany Haddish, Sam Richardson",
+      "details": {
+        "year": "2022",
+        "cast": "Tiffany Haddish, Sam Richardson",
+        "mediaType": "series",
+        "imdbId": "tt12614214"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt12614214/",
+        "drive": "https://drive.google.com/file/d/1ssjb_J78mzHycxX46XSefW2CAvcggzvq/view"
+      },
+      "body": "# The Afterparty\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: series (2022)\n- Cast/Director: Tiffany Haddish, Sam Richardson\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt12614214/"
+    },
+    {
+      "id": "05_movies_tv/the-further-mis-adventures-of-cliff-booth",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "The Further Mis-Adventures of Cliff Booth.md",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "type": "watchlist",
+      "status": "queued",
+      "rawStatus": "queued",
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "imdb",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T12:48:31.798Z",
+      "tags": [],
+      "summary": "Type: movie (2026) · Cast/Director: Brad Pitt, Elizabeth Debicki",
+      "details": {
+        "year": "2026",
+        "cast": "Brad Pitt, Elizabeth Debicki",
+        "mediaType": "movie",
+        "imdbId": "tt36408401"
+      },
+      "urls": {
+        "imdb": "https://www.imdb.com/title/tt36408401/",
+        "drive": "https://drive.google.com/file/d/17MumpaoqKu_GoB8HduUU_z67cEbmI71U/view"
+      },
+      "body": "# The Further Mis-Adventures of Cliff Booth\n\n## Source Metadata\n\nManual entry\n\n## Description\n\n- Type: movie (2026)\n- Cast/Director: Brad Pitt, Elizabeth Debicki\n- Rating: Unknown\n- Summary: Pending enrichment.\n\n## Links\n\n- IMDB: https://www.imdb.com/title/tt36408401/"
+    },
+    {
+      "id": "03_locations/2026-12-14-loc-the-guild-difc",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-14-loc-the-guild-difc.md",
+      "title": "The Guild, DIFC",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "facebook",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T07:10:26.324Z",
+      "tags": [],
+      "summary": "Proper English breakfast AED 95 (eggs, mushrooms, tomatoes, beans, beef sausage/bacon, hash brown), daily 08:00-11:45, sourdough + hot drink/juice included in specials; +7% DIFC fee",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "ICD Brookfield Place, DIFC"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1705341127953483/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=The+Guild+ICD+Brookfield+Place+DIFC+Dubai",
+        "drive": "https://drive.google.com/file/d/1eQC0Sy9PXEQcbPnaBA8ZjVmto-wyne8A/view"
+      },
+      "body": "# The Guild, DIFC\n\n## Highlights & Must-Try\n- Proper English breakfast AED 95 (eggs, mushrooms, tomatoes, beans, beef sausage/bacon, hash brown), daily 08:00-11:45, sourdough + hot drink/juice included in specials; +7% DIFC fee\n- Christmas decor Dec 2026: velvet bows, trees, old-world glamour (reel by From Tapas To Towers, 13 Dec 2026)\n- Christmas Day fully booked; festive takeaway Dec: Beef Wellington AED 1,200, whole wood-fired turkey AED 1,600, desserts AED 250/500g\n- Sunday Breakfast 08:00-11:30; 30% off Salon breakfast Mon-Fri\n- Book: 800 3289 / theguilddubai.com\n- Google Maps: https://www.google.com/maps/search/?api=1&query=The+Guild+ICD+Brookfield+Place+DIFC+Dubai\n\n## User Notes\nTell me more about this"
+    },
+    {
+      "id": "06_gaming/2026-12-14-game-warriors-orochi-4",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-14-game-warriors-orochi-4.md",
+      "title": "WARRIORS OROCHI 4",
+      "type": "game",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": null,
+      "confidence": "high",
+      "category": "Co-op action RPG",
+      "platform": "steam",
+      "created": "2026-12-14",
+      "modifiedAt": "2026-12-14T08:27:48.707Z",
+      "tags": [],
+      "summary": "12:19 Local split-screen + online co-op, musou · Price: USD 59.99 (approx AED 220) checked 14 Dec 2026; Orochi 3 Ultimate Definitive USD 39.99 (approx AED 147): https://store.steampowered.com/app/1879330/",
+      "details": {
+        "price": "USD 59.99 (approx AED 220) checked 14 Dec 2026; Orochi 3 Ultimate Definitive USD 39.99 (approx AED 147): https://store.steampowered.com/app/1879330/"
+      },
+      "urls": {
+        "source": "https://store.steampowered.com/app/831560/WARRIORS_OROCHI_4/",
+        "steam": "https://store.steampowered.com/app/831560/WARRIORS_OROCHI_4/",
+        "drive": "https://drive.google.com/file/d/1r0N3ZPi8PdqZJ0WduCO4HEwW7jQOL0a_/view"
+      },
+      "body": "# WARRIORS OROCHI 4\n\n## Highlights\n- 12:19 Local split-screen + online co-op, musou\n- Price: USD 59.99 (approx AED 220) checked 14 Dec 2026; Orochi 3 Ultimate Definitive USD 39.99 (approx AED 147): https://store.steampowered.com/app/1879330/\n- Store: https://store.steampowered.com/app/831560/WARRIORS_OROCHI_4/\n\n## User Notes\nAdded 2026-12-14 from Kai co-op list with timestamps"
+    },
+    {
+      "id": "03_locations/2026-12-13-loc-al-fanar-seafood-al-seef",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-13-loc-al-fanar-seafood-al-seef.md",
+      "title": "Al Fanar Seafood Restaurant, Al Seef",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:17.912Z",
+      "tags": [],
+      "summary": "MICHELIN Guide Dubai 2026 Selected Emirati seafood, AED 50-150pp, daily 13:00-22:30 · Try machboos / jesheed / sharing trays",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Al Seef, Dubai Creek"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/3366887570185967/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Al+Fanar+Seafood+Restaurant+Al+Seef+Dubai",
+        "drive": "https://drive.google.com/file/d/1ihO6610FeVggVDVR4HOBbn03jKFwZhSy/view"
+      },
+      "body": "# Al Fanar Seafood Restaurant, Al Seef\n\n## Highlights & Must-Try\n- MICHELIN Guide Dubai 2026 Selected Emirati seafood, AED 50-150pp, daily 13:00-22:30\n- Try machboos / jesheed / sharing trays\n- Maps: https://www.google.com/maps/search/?api=1&query=Al+Fanar+Seafood+Restaurant+Al+Seef+Dubai\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list)"
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-code-rendered-documentary",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-code-rendered-documentary.md",
+      "title": "Build code-rendered documentary pipeline",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:03.579Z",
+      "tags": [
+        "remotion",
+        "elevenlabs",
+        "claude-code"
+      ],
+      "summary": "Agent writes script, scenes as code (timelines/maps/charts/kinetic type), renders MP4 locally, no video-model credits. Public: github.com/remotion-dev/skills · [ ] Install Remotion skills",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/2258725531739413/",
+        "drive": "https://drive.google.com/file/d/1Kd3XU5p6RWlSVdgteNZXgI018qWdLTh-/view"
+      },
+      "body": "# Build code-rendered documentary pipeline\n\n## Core Concept\nAgent writes script, scenes as code (timelines/maps/charts/kinetic type), renders MP4 locally, no video-model credits. Public: github.com/remotion-dev/skills\n\n## Suggested MVP Scope\n- [ ] Install Remotion skills\n- [ ] Render a 60s test documentary segment\n- [ ] Add ElevenLabs voiceover\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-dexter-1",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-dexter-1.md",
+      "title": "Evaluate Dexter-1 screen automation (Windows shim?)",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:09.421Z",
+      "tags": [
+        "dexter-1",
+        "vla-model",
+        "mcp"
+      ],
+      "summary": "Steelman Labs Dexter-1 0.8B open VLA: screen video to mouse actions. Caveat: capture/mouse client + MCP macOS-only; Windows+NVIDIA inference only. GitHub: github.com/Steelman-Labs/dexter",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1868903184252304/",
+        "drive": "https://drive.google.com/file/d/1MjO8X3CN-JMYOBtGIhaZ9jD5tCIFTGui/view"
+      },
+      "body": "# Evaluate Dexter-1 screen automation (Windows shim?)\n\n## Core Concept\nSteelman Labs Dexter-1 0.8B open VLA: screen video to mouse actions. Caveat: capture/mouse client + MCP macOS-only; Windows+NVIDIA inference only. GitHub: github.com/Steelman-Labs/dexter\n\n## Suggested MVP Scope\n- [ ] Decide: build Windows client shim vs park/watch\n- [ ] Read client/MCP code before any install (installer safety)\n- [ ] Isolated test with kill switch if proceeding\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-hermes-agent-curator",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-hermes-agent-curator.md",
+      "title": "Evaluate Hermes Agent self-improving skills",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:04.915Z",
+      "tags": [
+        "hermes-agent",
+        "skills",
+        "mcp"
+      ],
+      "summary": "Nous Research Hermes Agent (MIT) writes own SKILL.md skills; Curator marks stale/archives unused, never auto-deletes. GitHub: github.com/NousResearch/hermes-agent · [ ] Review skill-writing + Curator design",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/28740447195647050/",
+        "drive": "https://drive.google.com/file/d/1I2u8SQWavogDMkBbn9sYjHMJxlyplgkN/view"
+      },
+      "body": "# Evaluate Hermes Agent self-improving skills\n\n## Core Concept\nNous Research Hermes Agent (MIT) writes own SKILL.md skills; Curator marks stale/archives unused, never auto-deletes. GitHub: github.com/NousResearch/hermes-agent\n\n## Suggested MVP Scope\n- [ ] Review skill-writing + Curator design\n- [ ] Compare vs Muse memory/skills loop\n- [ ] Decide adopt patterns or park\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "03_locations/2026-12-13-loc-operation-falafel-of-street",
+      "shelf": "03_Locations",
+      "shelfLabel": "Locations",
+      "filename": "2026-12-13-loc-operation-falafel-of-street.md",
+      "title": "Operation Falafel (O:F Street)",
+      "type": "location",
+      "status": "want-to-visit",
+      "rawStatus": "want-to-visit",
+      "priority": null,
+      "confidence": "high",
+      "category": "Restaurant",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:16.508Z",
+      "tags": [],
+      "summary": "New O:F Street healthy menu: sourdough sandwiches AED 18-23, bowls AED 32-43 with kcal/macros · None (backfilled 2026-12-13 from saved-links list)",
+      "details": {
+        "city": "Dubai, UAE",
+        "area": "Festival City / Downtown / Deira"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1800521968748583/",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Operation+Falafel+Dubai+Festival+City",
+        "drive": "https://drive.google.com/file/d/1fo66UBud1_7VMswhPL7BprckLxtzZ2Y2/view"
+      },
+      "body": "# Operation Falafel (O:F Street)\n\n## Highlights & Must-Try\n- New O:F Street healthy menu: sourdough sandwiches AED 18-23, bowls AED 32-43 with kcal/macros\n- Maps: https://www.google.com/maps/search/?api=1&query=Operation+Falafel+Dubai+Festival+City\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list)"
+    },
+    {
+      "id": "99_archive/2026-12-13-ref-space-planet-tiktok",
+      "shelf": "99_Archive",
+      "shelfLabel": "Archive",
+      "filename": "2026-12-13-ref-space-planet-tiktok.md",
+      "title": "Space Planet TikTok",
+      "type": "reference",
+      "status": "archived",
+      "rawStatus": null,
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "tiktok",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:24.372Z",
+      "tags": [
+        "tiktok",
+        "space",
+        "needs-review"
+      ],
+      "summary": "@spaceplanethq photo-carousel space post · Content not readable via web fetch; screenshot needed to categorize",
+      "details": {},
+      "urls": {
+        "source": "https://vm.tiktok.com/ZN8XLWspe/",
+        "drive": "https://drive.google.com/file/d/1txkdN5-gDEHaKpczLmH5PbnLXkZq6Dwf/view"
+      },
+      "body": "# Space Planet TikTok\n\n## Summary\n- @spaceplanethq photo-carousel space post\n- Content not readable via web fetch; screenshot needed to categorize"
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-opendesign",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-opendesign.md",
+      "title": "Trial OpenDesign AI design workspace",
+      "type": "project",
+      "status": "ready_for_review",
+      "rawStatus": "ready_for_review",
+      "priority": "high",
+      "confidence": "high",
+      "category": "design-asset",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-15T00:22:19.769Z",
+      "tags": [
+        "open-design",
+        "claude-code",
+        "mcp"
+      ],
+      "summary": "Local-first Apache-2.0 Claude Design alternative; existing coding agent generates prototypes/decks/motion from DESIGN.md. GitHub: github.com/nexu-io/open-design · [ ] Install from GitHub Releases on Windows workstatio…",
+      "details": {
+        "startedAt": "2026-12-15 04:15",
+        "completedAt": "2026-12-15 04:22"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1352379226960807/",
+        "drive": "https://drive.google.com/file/d/133bY1b1vzTWBP3RfEO_Kk4wIab9iku4a/view"
+      },
+      "body": "# Trial OpenDesign AI design workspace\n\n## Core Concept\nLocal-first Apache-2.0 Claude Design alternative; existing coding agent generates prototypes/decks/motion from DESIGN.md. GitHub: github.com/nexu-io/open-design\n\n## Suggested MVP Scope\n- [ ] Install from GitHub Releases on Windows workstation (read README first, no curl|sh)\n- [ ] Generate a LearnX prototype from a DESIGN.md\n- [ ] Export HTML/PPTX and compare vs current workflow\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)\n\n## Antigravity Task (Kai approved 2026-12-15)\nInstall OpenDesign from Releases (no curl|sh blind), brief to prototype for LearnX/ktsai, export HTML, compare vs Hallmark output.\n\n## Build Log\n- **2026-12-15 04:22 — Scaffold Complete (`~/AntigravityWork/projects/opendesign`)**\n  - Researched `nexu-io/open-design` (Apache-2.0, latest release `open-design-v0.27.4` with official Windows installer `open-design-0.27.4-win-x64-setup.exe`, 444.48 MB, SHA-256 `1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416`) and `od-design-system-project/v1` design-system schema.\n  - Generated 12 workspace files (zero external npm dependencies):\n    - `IMPLEMENTATION_PLAN.md`, `README.md`, `package.json`, `.env.example`, `src/cli.mjs`\n    - `design-systems/learnx-ktsai/` (`manifest.json`, `DESIGN.md` with 8 substantive H2 sections, `tokens.css` declaring all 56 OpenDesign `TOKEN_SCHEMA` tokens + 4 LearnX AI state tokens grounded in `ktsai.space`)\n    - `scripts/install-opendesign.ps1` (safe GitHub Releases downloader + strict `Get-FileHash -Algorithm SHA256` verifier, `-DryRun` preview, explicit `-LaunchInstaller` gate, SmartScreen guidance, and `od mcp install antigravity --print` dry-run commands)\n    - `briefs/learnx-ktsai-prototype-brief.md` (Web Prototype HTML brief + 6-slide 16:9 PPTX executive deck brief)\n    - `exports/learnx-ktsai-baseline.html` (standalone interactive LearnX/`ktsai.space` HTML baseline with specialties explorer, filterable projects, career timeline, and OpenDesign-style live Tweaks drawer)\n    - `comparisons/opendesign-vs-hallmark.md` (weighted 5-dimension evaluation rubric for comparing OpenDesign HTML/PPTX exports vs Hallmark)\n  - Verified all checks pass (exit code `0`): `npm run validate` (5/5), `node src/cli.mjs preview --check` (HTTP 200 on `/` and `/design-system`), `npm run install:dry-run`, and `node src/cli.mjs compare`.\n  - **Next Steps for Kai:**\n    1. Preview the baseline artifact locally: `cd ~/AntigravityWork/projects/opendesign` then `npm run preview` (`http://127.0.0.1:4173`).\n    2. Download & SHA-256 verify the official Windows installer: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-opendesign.ps1` (add `-LaunchInstaller` when ready to run it; SmartScreen `More info -> Run anyway` is expected for unsigned OpenDesign Windows builds).\n    3. Inspect MCP config before installing: `od mcp install antigravity --print`.\n    4. Import `design-systems/learnx-ktsai/` in OpenDesign, run the briefs in `briefs/learnx-ktsai-prototype-brief.md`, export HTML + PPTX into `exports/`, and score side-by-side against Hallmark in `comparisons/opendesign-vs-hallmark.md`."
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-cpp-3d-styles",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-cpp-3d-styles.md",
+      "title": "Try cpp-3d-styles Code to Video skill",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "3d-webxr",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:06.218Z",
+      "tags": [
+        "cpp",
+        "3d",
+        "agent-skill"
+      ],
+      "summary": "630 editable C++ 3D animation styles + Code to Video skill; agent adapts scene code, renders MP4, MIT. GitHub: github.com/petergpt/cpp-3d-styles · [ ] Clone repo, browse style library",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1142920048719789/",
+        "drive": "https://drive.google.com/file/d/1J6_vY1TnX7tT_Yb-oY-dARueWcvnHTxx/view"
+      },
+      "body": "# Try cpp-3d-styles Code to Video skill\n\n## Core Concept\n630 editable C++ 3D animation styles + Code to Video skill; agent adapts scene code, renders MP4, MIT. GitHub: github.com/petergpt/cpp-3d-styles\n\n## Suggested MVP Scope\n- [ ] Clone repo, browse style library\n- [ ] Render one adapted scene\n- [ ] Check token/render cost\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-13-proj-apify-mcp",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-13-proj-apify-mcp.md",
+      "title": "Wire Apify MCP scrapers into agent",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "automation",
+      "platform": "facebook",
+      "created": "2026-12-13",
+      "modifiedAt": "2026-12-13T19:10:08.072Z",
+      "tags": [
+        "apify",
+        "mcp",
+        "web-scraping"
+      ],
+      "summary": "One Apify MCP gives agent marketplace of ready scrapers (Instagram/Reddit/LinkedIn/Google Maps); free $5/mo usage (approx AED 18). MCP: mcp.apify.com · [ ] Connect hosted MCP with OAuth",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1031634316014264/",
+        "drive": "https://drive.google.com/file/d/1XRDzw_iYHEVwHtCkZeRxjACVtHmnkxC0/view"
+      },
+      "body": "# Wire Apify MCP scrapers into agent\n\n## Core Concept\nOne Apify MCP gives agent marketplace of ready scrapers (Instagram/Reddit/LinkedIn/Google Maps); free $5/mo usage (approx AED 18). MCP: mcp.apify.com\n\n## Suggested MVP Scope\n- [ ] Connect hosted MCP with OAuth\n- [ ] Test one scraper Actor with charge cap\n- [ ] Compare vs current browser workflow\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-12-proj-harness2",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-12-proj-harness2.md",
+      "title": "Apply Harness2 agent-setup auto-improvement",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "ai-agent",
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:10:15.228Z",
+      "tags": [
+        "harness2",
+        "agent-harness",
+        "open-source"
+      ],
+      "summary": "Google Research Apache-2.0 tool auto-improves agent harness files (prompts/memory/skills), model unchanged; executors OpenCode/Codex, research code. · [ ] Read repo + paper claims",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1702551711323850/",
+        "drive": "https://drive.google.com/file/d/1WyRAW5XKQVbwla92kB22BiIX9aNmCBOm/view"
+      },
+      "body": "# Apply Harness2 agent-setup auto-improvement\n\n## Core Concept\nGoogle Research Apache-2.0 tool auto-improves agent harness files (prompts/memory/skills), model unchanged; executors OpenCode/Codex, research code.\n\n## Suggested MVP Scope\n- [ ] Read repo + paper claims\n- [ ] Trial on a copy of agent config\n- [ ] Measure before/after\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "02_shopping/2026-12-12-shop-asus-ascent-gx10",
+      "shelf": "02_Shopping",
+      "shelfLabel": "Shopping",
+      "filename": "2026-12-12-shop-asus-ascent-gx10.md",
+      "title": "ASUS Ascent GX10",
+      "type": "shopping",
+      "status": "wishlist",
+      "rawStatus": "wishlist",
+      "priority": null,
+      "confidence": "high",
+      "category": "Electronics",
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:10:19.249Z",
+      "tags": [],
+      "summary": "NVIDIA GB10, 128GB unified memory, DGX Spark-class local AI box · ComfyUI local image generation, no cloud credits",
+      "details": {
+        "price": "USD 2,999 launch (approx AED 11,014); later USD 5,999-7,999 (approx AED 22,030-29,380)",
+        "brand": "ASUS"
+      },
+      "urls": {
+        "source": "https://facebook.com/reel/1094946033518408/",
+        "drive": "https://drive.google.com/file/d/1wtSfBWzrQkue3e2GwhFeMcImj0eZHQg7/view"
+      },
+      "body": "# ASUS Ascent GX10\n\n## Key Specs & Why I Saved It\n- NVIDIA GB10, 128GB unified memory, DGX Spark-class local AI box\n- ComfyUI local image generation, no cloud credits\n- Overkill for image gen alone; value is local LLM/agent inference\n\n## Notes\nNone (backfilled 2026-12-13 from saved-links list)"
+    },
+    {
+      "id": "05_movies_tv/2026-12-12-movie-billionaires-bunker",
+      "shelf": "05_Movies_TV",
+      "shelfLabel": "Movies & TV",
+      "filename": "2026-12-12-movie-billionaires-bunker.md",
+      "title": "Billionaires Bunker recap",
+      "type": "reference",
+      "status": "queued",
+      "rawStatus": null,
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:17:21.790Z",
+      "tags": [
+        "movie-recap",
+        "thriller",
+        "netflix"
+      ],
+      "summary": "Billionaires' Bunker (El refugio atomico), Netflix Spanish thriller 2025, 8 eps · Money Heist creators; cancelled after S1, cliffhanger unresolved",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1819488539164529/",
+        "drive": "https://drive.google.com/file/d/1BUG3anf69RpldSW_3dguG1xSaSLgn4J6/view"
+      },
+      "body": "# Billionaires Bunker recap\n\n## Summary\n- Billionaires' Bunker (El refugio atomico), Netflix Spanish thriller 2025, 8 eps\n- Money Heist creators; cancelled after S1, cliffhanger unresolved\n- Recap: staged fake apocalypse scams billionaires into Kimera Underground Park"
+    },
+    {
+      "id": "04_recipes/2026-12-12-recipe-dates-gorgonzola-anchovy",
+      "shelf": "04_Recipes",
+      "shelfLabel": "Recipes",
+      "filename": "2026-12-12-recipe-dates-gorgonzola-anchovy.md",
+      "title": "Dates with gorgonzola and anchovy",
+      "type": "reference",
+      "status": "to-try",
+      "rawStatus": null,
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:17:18.422Z",
+      "tags": [
+        "recipe",
+        "appetizer",
+        "dates"
+      ],
+      "summary": "Pit dates, stuff gorgonzola, top anchovy · Olive oil + chili flakes; Spanish Christmas appetizer",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1211023981247400/",
+        "drive": "https://drive.google.com/file/d/135-F_3XqAaOkkIljI_x0CJ0RK2t1Xvsm/view"
+      },
+      "body": "# Dates with gorgonzola and anchovy\n\n## Summary\n- Pit dates, stuff gorgonzola, top anchovy\n- Olive oil + chili flakes; Spanish Christmas appetizer"
+    },
+    {
+      "id": "04_recipes/2026-12-12-recipe-feta-parmesan-stuffed-dates",
+      "shelf": "04_Recipes",
+      "shelfLabel": "Recipes",
+      "filename": "2026-12-12-recipe-feta-parmesan-stuffed-dates.md",
+      "title": "Feta-Parmesan roasted stuffed dates",
+      "type": "reference",
+      "status": "to-try",
+      "rawStatus": null,
+      "priority": null,
+      "confidence": null,
+      "category": null,
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:17:14.917Z",
+      "tags": [
+        "recipe",
+        "appetizer",
+        "dates"
+      ],
+      "summary": "Medjool dates, honey-dipped Parmesan-coated feta, roast 190C 15 min · Top honey-walnut herb crunch",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1673547401097342/",
+        "drive": "https://drive.google.com/file/d/1FDgBQ8kquuN-vkQr59HVG43ueqfhdJ4P/view"
+      },
+      "body": "# Feta-Parmesan roasted stuffed dates\n\n## Summary\n- Medjool dates, honey-dipped Parmesan-coated feta, roast 190C 15 min\n- Top honey-walnut herb crunch"
+    },
+    {
+      "id": "06_gaming/2026-12-12-game-littlebigplanet-bonsai",
+      "shelf": "06_Gaming",
+      "shelfLabel": "Gaming",
+      "filename": "2026-12-12-game-littlebigplanet-bonsai.md",
+      "title": "Restore LittleBigPlanet online via Bonsai + RPCS3",
+      "type": "project",
+      "status": "to-try",
+      "rawStatus": "to-try",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "web-app",
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-15T11:31:38.403Z",
+      "tags": [
+        "rpcs3",
+        "emulation",
+        "fan-server"
+      ],
+      "summary": "Bonsai fan server + Refresher patcher restores LBP 1/2/3 online via RPCS3; needs own game copy. Docs: docs.lbpbonsai.com · [ ] Fresh RPCS3 install",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/30001076962819781/",
+        "drive": "https://drive.google.com/file/d/1sCVpUzYlrPJlAtqsJfeZAZgQc0-owUb7/view"
+      },
+      "body": "# Restore LittleBigPlanet online via Bonsai + RPCS3\n\n## Core Concept\nBonsai fan server + Refresher patcher restores LBP 1/2/3 online via RPCS3; needs own game copy. Docs: docs.lbpbonsai.com\n\n## Suggested MVP Scope\n- [ ] Fresh RPCS3 install\n- [ ] Register Bonsai account\n- [ ] Patch with Refresher, test online\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-12-proj-claude-3d-worlds-plugins",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-12-proj-claude-3d-worlds-plugins.md",
+      "title": "Test Claude 3D worlds plugin stack",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "3d-webxr",
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-13T19:10:13.869Z",
+      "tags": [
+        "mapanything",
+        "blender-mcp",
+        "hunyuan3d",
+        "unirig"
+      ],
+      "summary": "5 public tools: MapAnything, Blender MCP, Hunyuan3D 2.1, UniRig, Poly Haven for agent-built 3D worlds (WebXR relevant, oversells one-prompt). · [ ] Install Blender MCP",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/1480906380772104/",
+        "drive": "https://drive.google.com/file/d/13K5yWWbB2h1z4TOitP2UGuN0dXig4m99/view"
+      },
+      "body": "# Test Claude 3D worlds plugin stack\n\n## Core Concept\n5 public tools: MapAnything, Blender MCP, Hunyuan3D 2.1, UniRig, Poly Haven for agent-built 3D worlds (WebXR relevant, oversells one-prompt).\n\n## Suggested MVP Scope\n- [ ] Install Blender MCP\n- [ ] Generate one Hunyuan3D asset on RTX 4080\n- [ ] Rig with UniRig, export GLB\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)"
+    },
+    {
+      "id": "01_projects/2026-12-12-proj-homedroid",
+      "shelf": "01_Projects",
+      "shelfLabel": "Projects",
+      "filename": "2026-12-12-proj-homedroid.md",
+      "title": "Turn spare Android into HomeDroid server",
+      "type": "project",
+      "status": "needs_triage",
+      "rawStatus": "needs_triage",
+      "priority": "medium",
+      "confidence": "low",
+      "category": "automation",
+      "platform": "facebook",
+      "created": "2026-12-12",
+      "modifiedAt": "2026-12-14T07:24:17.415Z",
+      "tags": [
+        "android",
+        "homelab",
+        "self-hosted"
+      ],
+      "summary": "One APK, no root: old Android as home server (Jellyfin/Home Assistant/Immich/AdGuard/Vaultwarden/local AI), GPL-3.0. GitHub: github.com/sudiptacmd/homedroid · [ ] Pick spare phone, read README",
+      "details": {},
+      "urls": {
+        "source": "https://facebook.com/reel/4645207139129662/",
+        "repo": "https://github.com/sudiptacmd/homedroid",
+        "drive": "https://drive.google.com/file/d/1Q6Wu4JuzCIJ9EYptOWIFOmGELVWwxCkw/view"
+      },
+      "body": "# Turn spare Android into HomeDroid server\n\n## Core Concept\nOne APK, no root: old Android as home server (Jellyfin/Home Assistant/Immich/AdGuard/Vaultwarden/local AI), GPL-3.0. GitHub: github.com/sudiptacmd/homedroid\n\n## Suggested MVP Scope\n- [ ] Pick spare phone, read README\n- [ ] Install APK, test one service\n- [ ] Check battery/thermal safety\n\n## User Notes\nNone (backfilled 2026-12-13 from saved-links list; social post, build intent inferred)\n\n## Additional source 2026-12-14\n- Nadeem Khan reel https://facebook.com/reel/2207383093187456/ (13 Dec 2026): Android 8+ one APK no root/Termux, Jellyfin/Immich/qBittorrent/Home Assistant/SSH/web hosting, USB/microSD as NAS, web dashboard. GitHub: https://github.com/sudiptacmd/homedroid"
+    }
+  ]
+}

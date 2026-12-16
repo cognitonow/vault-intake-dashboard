@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vault Intake — Cards Dashboard</title>
+  <meta name="description" content="Interactive editorial dashboard for Kai's Vault/Intake cards across Projects, Movies & TV, Gaming, Locations, Shopping, Recipes, Cars, and Archive.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1815'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='600' fill='%23f7f4ee'%3EVI%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('color-scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to cards</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="shelf-sidebar" aria-label="Vault shelves">
+      <div class="sidebar-head">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">VI</span>
+          <div class="brand-text">
+            <span class="brand-title">Vault Intake</span>
+            <span class="brand-sub" id="sync-stamp">Synced archive</span>
+          </div>
+        </div>
+        <button type="button" class="icon-btn mobile-only" id="close-sidebar-btn" aria-label="Close shelves menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <nav class="shelf-nav" id="shelf-nav" aria-label="Filter by shelf">
+        <!-- Populated dynamically from data/cards.json -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <label class="archive-toggle" for="include-archive-checkbox">
+          <input type="checkbox" id="include-archive-checkbox">
+          <span>Include 99_Archive</span>
+        </label>
+        <div class="sidebar-meta">
+          <a id="vault-drive-link" href="https://drive.google.com/drive/folders/1F7W1ZYW2o4iQartFfRaWZhulOJ_6j3jO" target="_blank" rel="noopener noreferrer" class="quiet-link">
+            Open Vault/Intake in Drive ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-only" id="open-sidebar-btn" aria-label="Open shelves menu" aria-controls="shelf-sidebar" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="heading-group">
+            <h1 id="active-shelf-title">All Intake Cards</h1>
+            <p class="shelf-subtitle" id="active-shelf-desc">Loading Vault/Intake index…</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="triage-actions" id="triage-actions" hidden>
+            <button type="button" class="btn-secondary" id="export-overrides-btn">
+              Export Changes (<span id="overrides-count">0</span>)
+            </button>
+            <button type="button" class="btn-ghost" id="reset-overrides-btn" title="Clear local status edits">
+              Reset
+            </button>
+          </div>
+
+          <button type="button" class="icon-btn theme-toggle" id="theme-toggle-btn" title="Toggle color theme">
+            <span class="theme-option theme-to-dark">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="sr-only">Switch to dark theme</span>
+            </span>
+            <span class="theme-option theme-to-light">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              <span class="sr-only">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="main-content">
+        <section class="summary-strip" aria-label="Vault overview">
+          <div class="metrics-row" id="metrics-row">
+            <button type="button" class="metric-tile" data-quick-filter="all" id="metric-visible">
+              <span class="metric-label">Showing</span>
+              <span class="metric-value" id="stat-showing">0</span>
+            </button>
+            <button type="button" class="metric-tile" data-quick-filter="needs_triage" id="metric-triage">
+              <span class="metric-label">Needs Triage</span>
+              <span class="metric-value" id="stat-triage">0</span>
+            </button>
+            <button type="button" class="metric-tile" data-quick-filter="ready_for_review" id="metric-review">
+              <span class="metric-label">Ready for Review</span>
+              <span class="metric-value" id="stat-review">0</span>
+            </button>
+            <button type="button" class="metric-tile" data-quick-filter="pinned" id="metric-pinned">
+              <span class="metric-label">Pinned</span>
+              <span class="metric-value" id="stat-pinned">0</span>
+            </button>
+          </div>
+
+          <div class="distribution-wrap" aria-label="Shelf distribution">
+            <div class="distribution-bar" id="distribution-bar" role="group" aria-label="Cards per shelf"></div>
+            <div class="distribution-legend" id="distribution-legend"></div>
+          </div>
+        </section>
+
+        <section class="toolbar" aria-label="Search, filter, and view options">
+          <div class="toolbar-primary">
+            <div class="search-field">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <label for="search-input" class="sr-only">Search cards</label>
+              <input type="search" id="search-input" placeholder="Search titles, tags, cast, stack, locations…" autocomplete="off" spellcheck="false">
+              <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+            </div>
+
+            <div class="toolbar-controls">
+              <label class="select-wrap" for="priority-filter">
+                <span class="sr-only">Filter by priority</span>
+                <select id="priority-filter" aria-label="Filter by priority">
+                  <option value="all">All priorities</option>
+                  <option value="high">High priority</option>
+                  <option value="medium">Medium priority</option>
+                  <option value="low">Low priority</option>
+                </select>
+              </label>
+
+              <label class="select-wrap" for="platform-filter">
+                <span class="sr-only">Filter by platform</span>
+                <select id="platform-filter" aria-label="Filter by platform">
+                  <option value="all">All sources</option>
+                </select>
+              </label>
+
+              <label class="select-wrap" for="sort-select">
+                <span class="sr-only">Sort cards</span>
+                <select id="sort-select" aria-label="Sort cards">
+                  <option value="newest">Newest first</option>
+                  <option value="oldest">Oldest first</option>
+                  <option value="title">Title A–Z</option>
+                  <option value="priority">Priority first</option>
+                </select>
+              </label>
+
+              <div class="view-switcher" role="group" aria-label="Layout mode">
+                <button type="button" class="view-btn" id="view-grid-btn" data-view="grid" aria-pressed="true" title="Card grid (G)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                  <span>Grid</span>
+                </button>
+                <button type="button" class="view-btn" id="view-board-btn" data-view="board" aria-pressed="false" title="Status board (B)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="3" width="5" height="12" rx="1"/><rect x="17" y="3" width="4" height="15" rx="1"/></svg>
+                  <span>Board</span>
+                </button>
+                <button type="button" class="view-btn" id="view-list-btn" data-view="list" aria-pressed="false" title="Compact list (L)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                  <span>List</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="status-pills" id="status-pills" role="group" aria-label="Filter by status">
+            <!-- Populated dynamically -->
+          </div>
+        </section>
+
+        <section class="results-area" aria-live="polite" aria-atomic="false">
+          <div id="cards-container" class="cards-grid"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <h2 id="empty-state-title">No matching cards</h2>
+            <p id="empty-state-body">Try clearing your search or switching shelves.</p>
+            <button type="button" class="btn-secondary" id="clear-filters-btn">Clear all filters</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Native modal dialog for full card inspection and local triage -->
+  <dialog id="card-dialog" class="card-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div class="dialog-eyebrow-row">
+          <span class="shelf-tag" id="dialog-shelf"></span>
+          <span class="meta-mono" id="dialog-date"></span>
+          <span class="local-edit-badge" id="dialog-edited-badge" hidden>Edited locally</span>
+        </div>
+        <div class="dialog-title-row">
+          <h2 id="dialog-title"></h2>
+          <div class="dialog-head-controls">
+            <button type="button" class="icon-btn" id="dialog-prev-btn" aria-label="Previous card" title="Previous (←)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="dialog-next-btn" aria-label="Next card" title="Next (→)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="dialog-pin-btn" aria-label="Pin card" aria-pressed="false" title="Pin card">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="dialog-close-btn" aria-label="Close card dialog" title="Close (Esc)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="dialog-body">
+        <div class="dialog-triage-bar">
+          <label class="triage-status-label" for="dialog-status-select">
+            <span>Status</span>
+            <select id="dialog-status-select"></select>
+          </label>
+          <div class="dialog-links" id="dialog-links"></div>
+        </div>
+
+        <dl class="dialog-meta-grid" id="dialog-meta-grid"></dl>
+
+        <div class="dialog-tags" id="dialog-tags" hidden></div>
+
+        <article class="dialog-markdown" id="dialog-markdown"></article>
+      </div>
+
+      <footer class="dialog-footer">
+        <span class="meta-mono dialog-filename" id="dialog-filename"></span>
+        <div class="dialog-footer-actions">
+          <button type="button" class="btn-ghost" id="dialog-copy-md-btn">Copy Markdown</button>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

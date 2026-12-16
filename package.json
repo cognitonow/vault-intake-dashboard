@@ -1,0 +1,17 @@
+{
+  "name": "vault-intake-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Editorial card dashboard for Kai's Vault/Intake shelves (Projects, Movies & TV, Gaming, Locations, Shopping, Recipes, Cars, Archive).",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "build:data": "node scripts/build-data.mjs",
+    "sync": "node scripts/sync-from-drive.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
